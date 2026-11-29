@@ -3134,36 +3134,13 @@ def build_elo_rankings(elo_ratings):
     return rows
 
 
-def build_nhl_elo_ratings(games):
-    """Same classic sequential Elo math as build_elo_ratings() (NBA), over
-    NHL games instead. Kept as its own function rather than generalizing
-    the NBA one to take both -- they pull from entirely different raw
-    data shapes (balldontlie vs ESPN's scoreboard), and this one's input
-    is already the flat {home, away, hs, vs, date} shape
-    fetch_nhl_season_games() produces, so sharing would mean forcing one
-    of them through an adapter for no real benefit."""
-    completed = sorted(games, key=lambda g: g["date"])
-    ratings = {}
-    for g in completed:
-        if g["home"] not in NHL_TEAM_CN or g["away"] not in NHL_TEAM_CN:
-            continue
-        r_home = ratings.setdefault(g["home"], ELO_INITIAL)
-        r_away = ratings.setdefault(g["away"], ELO_INITIAL)
-        expected_home = 1.0 / (1.0 + 10 ** ((r_away - r_home) / 400.0))
-        actual_home   = 1.0 if g["hs"] > g["vs"] else 0.0
-        delta = ELO_K * (actual_home - expected_home)
-        ratings[g["home"]] = r_home + delta
-        ratings[g["away"]] = r_away - delta
-    return {team: round(r, 1) for team, r in ratings.items()}
-
-
 NHL_SCORING_MODEL_MIN_GAMES = 100  # league-wide, roughly 3+ games/team across 32 teams, before team GF/GA averages are trusted
 
 
 def build_nhl_scoring_model(games):
-    """Goal-based scoring model for NHL puck-line/totals edges, built the
-    same way build_nhl_elo_ratings() builds Elo -- from this season's real
-    completed games only (ESPN scoreboard via fetch_nhl_season_games()).
+    """Goal-based scoring model for NHL's puck-line edge (analyze_nhl()'s
+    only market now), built from this season's real completed games only
+    (ESPN scoreboard via fetch_nhl_season_games()).
 
     This deliberately does NOT reuse the NBA side's DYNAMIC_STD_BASE/
     TOTAL_STD_BASE: those are calibrated for a sport where games land in
@@ -3237,7 +3214,7 @@ def predict_nhl_score(home, away, scoring_model):
 
 
 def build_nfl_elo_ratings(games):
-    """Same classic sequential Elo math as build_nhl_elo_ratings(), over
+    """Same classic sequential Elo math as build_elo_ratings() (NBA), over
     NFL games instead -- used for NFL's moneyline edge."""
     completed = sorted(games, key=lambda g: g["date"])
     ratings = {}
@@ -3335,17 +3312,18 @@ def tier_from_edge(meets_threshold, edge):
 NHL_EDGE_THRESHOLD = 0.07  # lowered from 0.08 at the user's request once NHL started writing real settled history (see analyze_nhl()) -- a relative edge % (model vs. devigged market), not a scoring-scale number
 
 
-def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=None,
+def analyze_nhl(odds_games, scoring_model, today_s, nhl_injuries=None,
                  history=None, is_official_run=False):
-    """NHL picks for the next real upcoming slate across all three markets:
-    moneyline (Elo blended with devigged market win probability), puck
-    line, and totals (both of the latter using build_nhl_scoring_model()'s
-    real goal-based projection and empirical std, blended with the market
-    consensus line the same MODEL_WEIGHT/MARKET_WEIGHT way the NBA
-    spread/totals pipelines already do). Puck line and totals are skipped
-    entirely when scoring_model has no usable numbers yet (early season,
-    under NHL_SCORING_MODEL_MIN_GAMES) -- moneyline still runs on Elo
-    alone.
+    """NHL picks for the next real upcoming slate -- puck line only, at the
+    user's request (moneyline and totals used to also run here; both were
+    removed, not just hidden from output, so a book's h2h/totals markets
+    no longer cost a wasted pass over this function's main loop). Uses
+    build_nhl_scoring_model()'s real goal-based projection and empirical
+    std, blended with the market consensus line the same MODEL_WEIGHT/
+    MARKET_WEIGHT way the NBA spread pipeline already does. Produces no
+    picks at all when scoring_model has no usable numbers yet (early
+    season, under NHL_SCORING_MODEL_MIN_GAMES) -- unlike before, there's
+    no Elo-only moneyline fallback to keep running in that window.
 
     Uses compute_target_date(odds_games, today_s) rather than literally
     filtering on today_s -- the same "today_s is usually the wrong date"
@@ -3362,23 +3340,25 @@ def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=No
     does NOT feed into any of this function's own edge/probability math;
     see fetch_nhl_injuries()'s docstring for why.
 
-    Like analyze_nfl(), this now writes qualifying picks into the shared
-    history dict (tagged "league": "nhl", "market": one of "nhl_moneyline"/
-    "nhl_puckline"/"nhl_total") when is_official_run -- at the user's
-    request, once NHL_EDGE_THRESHOLD was lowered to 0.07, to start
-    tracking real settled performance the same way NBA/NFL already do.
-    grade_pending_nhl_history() (called from run()) settles these
-    against real final scores. Every pick/tier/edge number here is still
-    computed the same honest way as everything else in this file -- but
-    with a brand new, thin settled sample, so calc_performance()'s own
-    min-sample handling is what keeps an early, noisy NHL win rate from
-    being presented with false confidence.
+    Like analyze_nfl(), this writes qualifying picks into the shared
+    history dict (tagged "league": "nhl", "market": "nhl_puckline") when
+    is_official_run -- at the user's request, once NHL_EDGE_THRESHOLD was
+    lowered to 0.07, to start tracking real settled performance the same
+    way NBA/NFL already do. grade_pending_nhl_history() (called from
+    run()) settles these against real final scores. Every pick/tier/edge
+    number here is still computed the same honest way as everything else
+    in this file -- but with a brand new, thin settled sample, so
+    calc_performance()'s own min-sample handling is what keeps an early,
+    noisy NHL win rate from being presented with false confidence.
     """
     picks = {}
     history = history if history is not None else {}
     nhl_injuries = nhl_injuries or {}
     has_scoring_model = scoring_model.get("league_avg") is not None
     target_date = compute_target_date(odds_games, today_s)
+
+    if not has_scoring_model:
+        return []
 
     for g in odds_games:
         try:
@@ -3396,10 +3376,6 @@ def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=No
             continue
         bookmakers = g.get("bookmakers", [])
 
-        r_home = elo_ratings.get(home, ELO_INITIAL)
-        r_away = elo_ratings.get(away, ELO_INITIAL)
-        elo_prob_home = 1.0 / (1.0 + 10 ** ((r_away - r_home) / 400.0))
-
         game_id    = "%s@%s_%s" % (away, home, g_date)
         start_time = c_time_tw.strftime("%m/%d %H:%M")
         matchup    = "%s @ %s" % (NHL_TEAM_CN.get(away, away), NHL_TEAM_CN.get(home, home))
@@ -3412,57 +3388,9 @@ def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=No
             if existing is None or edge > existing["edge"]:
                 picks[key] = entry
 
-        # ---- Moneyline ----
-        for book in bookmakers:
-            for market in book.get("markets", []):
-                if market.get("key") != "h2h":
-                    continue
-                for outcome in market.get("outcomes", []):
-                    name  = normalize_nhl_team(outcome.get("name", ""))
-                    price = outcome.get("price")
-                    if not price or price <= 0 or name not in (home, away):
-                        continue
-
-                    elo_prob    = elo_prob_home if name == home else (1 - elo_prob_home)
-                    market_prob = get_consensus_moneyline_prob(bookmakers, name, normalize=normalize_nhl_team)
-                    if market_prob is None:
-                        continue
-
-                    blended_prob    = elo_prob * MODEL_WEIGHT + market_prob * MARKET_WEIGHT
-                    edge            = blended_prob - (1 / price)
-                    meets_threshold = edge >= NHL_EDGE_THRESHOLD
-                    stake           = kelly_stake(blended_prob, price, BANKROLL)
-
-                    keep("moneyline", edge, {
-                        "market": "moneyline", "tier": tier_from_edge(meets_threshold, edge),
-                        "meets_threshold": meets_threshold,
-                        "matchup": matchup, "start_time": start_time,
-                        "bet": NHL_TEAM_CN.get(name, name) + " 勝",
-                        "price": price, "book": book.get("title", "?"),
-                        "prob": blended_prob, "edge": edge, "kelly_stake": stake,
-                        "missing": missing_str,
-                    })
-
-                    if meets_threshold and is_official_run:
-                        hist_id = game_id + "_moneyline"
-                        existing_h = history.get(hist_id)
-                        if existing_h is None or edge > existing_h.get("edge", 0):
-                            history[hist_id] = {
-                                "date": g_date, "league": "nhl", "market": "nhl_moneyline",
-                                "matchup": matchup, "bet": NHL_TEAM_CN.get(name, name) + " 勝",
-                                "book": book.get("title", "?"), "price": price,
-                                "prob": round(blended_prob, 4), "edge": round(edge, 4),
-                                "kelly_stake": stake,
-                                "result": existing_h.get("result", "pending") if existing_h else "pending",
-                            }
-
-        if not has_scoring_model:
-            continue
         model_home_goals, model_away_goals = predict_nhl_score(home, away, scoring_model)
         model_margin = model_home_goals - model_away_goals
-        model_total  = model_home_goals + model_away_goals
         margin_std   = scoring_model["margin_std"]
-        total_std    = scoring_model["total_std"]
 
         # ---- Puck line ----
         for book in bookmakers:
@@ -3512,57 +3440,6 @@ def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=No
                                 "result": existing_h.get("result", "pending") if existing_h else "pending",
                             }
 
-        # ---- Totals ----
-        for book in bookmakers:
-            for market in book.get("markets", []):
-                if market.get("key") != "totals":
-                    continue
-                book_consensus_total = get_consensus_total(bookmakers, exclude_book=book.get("title"))
-                for outcome in market.get("outcomes", []):
-                    side = outcome.get("name", "").lower()
-                    if side not in ("over", "under"):
-                        continue
-                    total_line = outcome.get("point")
-                    price      = outcome.get("price")
-                    if total_line is None or not price or price <= 0:
-                        continue
-
-                    t_consensus = book_consensus_total if book_consensus_total is not None else total_line
-                    total_advantage = (t_consensus - total_line) if side == "over" else (total_line - t_consensus)
-                    if total_advantage < 0:
-                        continue
-
-                    blended_total = model_total * MODEL_WEIGHT + t_consensus * MARKET_WEIGHT
-                    prob_over = simulate_cover(blended_total - total_line, 0, std=total_std)
-                    prob = prob_over if side == "over" else (1 - prob_over)
-                    edge = prob - (1 / price)
-                    meets_threshold = edge >= NHL_EDGE_THRESHOLD
-                    stake = kelly_stake(prob, price, BANKROLL)
-                    side_cn = "大分 Over" if side == "over" else "小分 Under"
-
-                    keep("totals", edge, {
-                        "market": "totals", "tier": tier_from_edge(meets_threshold, edge),
-                        "meets_threshold": meets_threshold,
-                        "matchup": matchup, "start_time": start_time,
-                        "bet": "%s %.1f" % (side_cn, total_line),
-                        "price": price, "book": book.get("title", "?"),
-                        "prob": prob, "edge": edge, "kelly_stake": stake,
-                        "missing": missing_str,
-                    })
-
-                    if meets_threshold and is_official_run:
-                        hist_id = game_id + "_total"
-                        existing_h = history.get(hist_id)
-                        if existing_h is None or edge > existing_h.get("edge", 0):
-                            history[hist_id] = {
-                                "date": g_date, "league": "nhl", "market": "nhl_total",
-                                "matchup": matchup, "bet": "%s %.1f" % (side_cn, total_line),
-                                "book": book.get("title", "?"), "price": price,
-                                "prob": round(prob, 4), "edge": round(edge, 4),
-                                "kelly_stake": stake, "predicted_total": round(model_total, 2),
-                                "result": existing_h.get("result", "pending") if existing_h else "pending",
-                            }
-
     out = []
     for p in picks.values():
         p = dict(p)
@@ -3572,18 +3449,18 @@ def analyze_nhl(odds_games, elo_ratings, scoring_model, today_s, nhl_injuries=No
     return out
 
 
-NHL_MARKET_LABEL = {"moneyline": "獨贏", "puckline": "讓分", "totals": "大小分"}
+NHL_MARKET_LABEL = {"puckline": "讓分"}
 
 
 def format_nhl_section(nhl_picks):
-    """Discord text block for today's NHL picks (moneyline, puck line,
-    totals), mirroring format_summer_league_section()'s style. Always
-    labels this experimental/unvalidated -- see analyze_nhl()'s docstring
-    -- rather than presenting it with the same confidence as the NBA
-    side's years-of-calibration-backed numbers."""
+    """Discord text block for today's NHL picks (puck line only -- see
+    analyze_nhl()'s docstring for why moneyline/totals were removed),
+    mirroring format_summer_league_section()'s style. Always labels this
+    experimental/unvalidated rather than presenting it with the same
+    confidence as the NBA side's years-of-calibration-backed numbers."""
     if not nhl_picks:
         return ""
-    lines = ["\n🏒 **NHL 冰球分析**（新功能，Elo/進球模型+市場勝率混合，目前尚無歷史命中率可參考，僅供觀察）\n"]
+    lines = ["\n🏒 **NHL 冰球分析**（新功能，進球模型+市場讓分混合，目前尚無歷史命中率可參考，僅供觀察）\n"]
     for p in sorted(nhl_picks, key=lambda x: x["edge"], reverse=True):
         tag = "🎯推薦" if p["meets_threshold"] else "👀觀察中"
         label = NHL_MARKET_LABEL.get(p["market"], p["market"])
@@ -4348,11 +4225,10 @@ def run():
         nhl_odds      = fetch_nhl_odds()
         nhl_games     = fetch_nhl_season_games()
         grade_pending_nhl_history(history, nhl_games)
-        nhl_elo       = build_nhl_elo_ratings(nhl_games)
         nhl_scoring   = build_nhl_scoring_model(nhl_games)
         nhl_injuries  = fetch_nhl_injuries()
         nhl_picks     = analyze_nhl(
-            nhl_odds, nhl_elo, nhl_scoring, today_s, nhl_injuries=nhl_injuries,
+            nhl_odds, nhl_scoring, today_s, nhl_injuries=nhl_injuries,
             history=history, is_official_run=is_official_run,
         )
         nhl_schedule  = build_nhl_schedule(nhl_odds, nhl_games, today_s, now_utc)
