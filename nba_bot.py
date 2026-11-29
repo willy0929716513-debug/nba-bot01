@@ -3142,14 +3142,15 @@ def build_nhl_scoring_model(games):
     only market now), built from this season's real completed games only
     (ESPN scoreboard via fetch_nhl_season_games()).
 
-    This deliberately does NOT reuse the NBA side's DYNAMIC_STD_BASE/
-    TOTAL_STD_BASE: those are calibrated for a sport where games land in
-    the 90-130 point range, so a point-scale std is meaningless for a
-    2-7 goal sport. margin_std/total_std here are instead the real,
-    empirical standard deviation of this season's actual (home - away)
-    and (home + away) goal counts, in goal units, so simulate_cover()'s
-    Monte Carlo simulation runs on the right scale for hockey instead of
-    just inheriting basketball's.
+    This deliberately does NOT reuse the NBA side's DYNAMIC_STD_BASE:
+    that's calibrated for a sport where games land in the 90-130 point
+    range, so a point-scale std is meaningless for a 2-7 goal sport.
+    margin_std here is instead the real, empirical standard deviation of
+    this season's actual (home - away) goal counts, in goal units, so
+    simulate_cover()'s Monte Carlo simulation runs on the right scale for
+    hockey instead of just inheriting basketball's. No total_std -- NHL
+    only recommends puck line (see analyze_nhl()'s docstring for why
+    totals was removed), so a totals-scale std would be dead weight.
 
     Team goals-for/against are plain season-to-date per-game averages,
     combined multiplicatively against the league average the same way
@@ -3157,18 +3158,18 @@ def build_nhl_scoring_model(games):
     adjustment, no injury data (no NHL injury feed wired in yet). A
     first-pass model, not claimed to be more sophisticated than that.
 
-    Returns margin_std/total_std/league_avg as None (and empty ratings)
-    until NHL_SCORING_MODEL_MIN_GAMES completed games are available --
-    early in a season, per-team averages from a handful of games would
-    be noise, not signal, so puck line/totals picks simply don't run
-    yet rather than running on unstable numbers.
+    Returns margin_std/league_avg as None (and empty ratings) until
+    NHL_SCORING_MODEL_MIN_GAMES completed games are available -- early
+    in a season, per-team averages from a handful of games would be
+    noise, not signal, so puck line picks simply don't run yet rather
+    than running on unstable numbers.
     """
     completed = [g for g in games if g["home"] in NHL_TEAM_CN and g["away"] in NHL_TEAM_CN]
     if len(completed) < NHL_SCORING_MODEL_MIN_GAMES:
         return {"ratings": {}, "league_avg": None, "home_adv": 0.0,
-                "margin_std": None, "total_std": None, "n_games": len(completed)}
+                "margin_std": None, "n_games": len(completed)}
 
-    gf, ga, margins, totals = {}, {}, [], []
+    gf, ga, margins = {}, {}, []
     for g in completed:
         h, a, hs, vs = g["home"], g["away"], g["hs"], g["vs"]
         gf.setdefault(h, []).append(hs)
@@ -3176,7 +3177,6 @@ def build_nhl_scoring_model(games):
         gf.setdefault(a, []).append(vs)
         ga.setdefault(a, []).append(hs)
         margins.append(hs - vs)
-        totals.append(hs + vs)
 
     def mean(xs):
         return sum(xs) / len(xs)
@@ -3194,7 +3194,6 @@ def build_nhl_scoring_model(games):
         "league_avg": round(league_avg, 3),
         "home_adv":   round(home_adv, 3),
         "margin_std": round(pstd(margins, home_adv), 3),
-        "total_std":  round(pstd(totals, league_avg * 2), 3),
         "n_games":    len(completed),
     }
 
