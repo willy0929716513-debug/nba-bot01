@@ -1,6 +1,6 @@
 {
   "version": "V2.0",
-  "generated_at": "2026-12-04 22:12",
+  "generated_at": "2026-12-05 22:11",
   "data_source": "即時數據",
   "run_type": "official",
   "regular_season": {
@@ -8,39 +8,39 @@
     "avg_edge": 0,
     "days": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "label": "今日賽事",
         "picks": [
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "馬刺 @ 獨行俠",
-            "start_time": "12/05 10:40",
-            "bet": "獨行俠 +8.5",
-            "price": 1.95,
-            "book": "FanDuel",
-            "prob": 57.0,
-            "edge": 5.7,
-            "kelly_stake": 23.4,
+            "matchup": "塞爾提克 @ 活塞",
+            "start_time": "12/06 08:40",
+            "bet": "活塞 +5.5",
+            "price": 1.93,
+            "book": "BetRivers",
+            "prob": 58.8,
+            "edge": 7.0,
+            "kelly_stake": 29.1,
             "missing": "陣容完整",
-            "consensus": "共識線: +8.4",
-            "ou_note": "OU: 模型 223.9 vs 市場 225.0 (無明顯偏向)",
+            "consensus": "共識線: +5.3",
+            "ou_note": "OU: 模型偏大分 (211.6 vs 市場 207.1) 偏Over",
             "market_implied_prob": null
           },
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "七六人 @ 老鷹",
-            "start_time": "12/05 08:10",
-            "bet": "老鷹 +1.5",
-            "price": 1.95,
-            "book": "Bovada",
-            "prob": 52.6,
-            "edge": 1.4,
-            "kelly_stake": 5.6,
+            "matchup": "灰熊 @ 拓荒者",
+            "start_time": "12/06 11:10",
+            "bet": "拓荒者 -4.0",
+            "price": 1.94,
+            "book": "LowVig.ag",
+            "prob": 51.9,
+            "edge": 0.4,
+            "kelly_stake": 1.5,
             "missing": "陣容完整",
-            "consensus": "共識線: +1.5",
-            "ou_note": "OU: 模型 230.1 vs 市場 227.1 (無明顯偏向)",
+            "consensus": "共識線: -4.1",
+            "ou_note": "OU: 模型偏大分 (227.2 vs 市場 224.0) 偏Over",
             "market_implied_prob": null
           }
         ],
@@ -48,31 +48,31 @@
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "七六人 @ 老鷹",
-            "start_time": "12/05 08:10",
-            "bet": "大分 Over 226.5",
+            "matchup": "塞爾提克 @ 活塞",
+            "start_time": "12/06 08:40",
+            "bet": "大分 Over 206.5",
             "price": 1.91,
-            "book": "BetMGM",
-            "prob": 53.5,
-            "edge": 1.2,
-            "kelly_stake": 4.8,
-            "model_total": 230.1,
-            "market_total": 227.1875,
+            "book": "BetRivers",
+            "prob": 54.5,
+            "edge": 2.1,
+            "kelly_stake": 9.0,
+            "model_total": 211.6,
+            "market_total": 207.125,
             "missing": "陣容完整"
           },
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "馬刺 @ 獨行俠",
-            "start_time": "12/05 10:40",
-            "bet": "小分 Under 225.5",
-            "price": 1.89,
+            "matchup": "灰熊 @ 拓荒者",
+            "start_time": "12/06 11:10",
+            "bet": "大分 Over 223.5",
+            "price": 1.91,
             "book": "BetMGM",
-            "prob": 51.9,
-            "edge": -1.0,
-            "kelly_stake": 0.0,
-            "model_total": 223.9,
-            "market_total": 224.9375,
+            "prob": 53.4,
+            "edge": 1.1,
+            "kelly_stake": 4.4,
+            "model_total": 227.2,
+            "market_total": 224.0625,
             "missing": "陣容完整"
           }
         ]
@@ -958,21 +958,21 @@
     }
   ],
   "schedule": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "games": [
       {
-        "home": "老鷹",
-        "away": "七六人",
-        "start_time": "12/05 08:10",
+        "home": "活塞",
+        "away": "塞爾提克",
+        "start_time": "12/06 08:40",
         "status": "未開始",
         "home_score": null,
         "away_score": null,
         "has_pick": false
       },
       {
-        "home": "獨行俠",
-        "away": "馬刺",
-        "start_time": "12/05 10:40",
+        "home": "拓荒者",
+        "away": "灰熊",
+        "start_time": "12/06 11:10",
         "status": "未開始",
         "home_score": null,
         "away_score": null,
@@ -985,15 +985,15 @@
   "power_rankings": [
     {
       "team": "馬刺",
-      "net": 10.1,
-      "off": 117.1,
-      "def": 107.0,
-      "form": -1.76,
+      "net": 10.0,
+      "off": 117.6,
+      "def": 107.6,
+      "form": -1.74,
       "pace": 100.9,
-      "efg": 54.0,
-      "tov_pct": 10.9,
-      "oreb_rate": 20.6,
-      "ft_rate": 27.6,
+      "efg": 54.2,
+      "tov_pct": 10.7,
+      "oreb_rate": 20.4,
+      "ft_rate": 27.9,
       "rank": 1
     },
     {
@@ -1024,8 +1024,8 @@
     },
     {
       "team": "拓荒者",
-      "net": 7.7,
-      "off": 116.7,
+      "net": 7.6,
+      "off": 116.6,
       "def": 109.0,
       "form": -0.83,
       "pace": 102.0,
@@ -1076,9 +1076,9 @@
     },
     {
       "team": "活塞",
-      "net": 4.8,
+      "net": 4.7,
       "off": 110.9,
-      "def": 106.1,
+      "def": 106.2,
       "form": -1.0,
       "pace": 98.9,
       "efg": 53.9,
@@ -1102,29 +1102,16 @@
     },
     {
       "team": "老鷹",
-      "net": 1.7,
-      "off": 114.6,
-      "def": 112.9,
-      "form": -0.05,
-      "pace": 104.6,
-      "efg": 52.6,
-      "tov_pct": 12.4,
+      "net": 2.1,
+      "off": 114.3,
+      "def": 112.2,
+      "form": 0.77,
+      "pace": 104.1,
+      "efg": 52.7,
+      "tov_pct": 12.5,
       "oreb_rate": 20.8,
-      "ft_rate": 22.0,
+      "ft_rate": 22.1,
       "rank": 10
-    },
-    {
-      "team": "七六人",
-      "net": 1.6,
-      "off": 113.3,
-      "def": 111.7,
-      "form": 0.21,
-      "pace": 100.2,
-      "efg": 53.1,
-      "tov_pct": 10.4,
-      "oreb_rate": 17.9,
-      "ft_rate": 28.2,
-      "rank": 11
     },
     {
       "team": "雷霆",
@@ -1137,6 +1124,19 @@
       "tov_pct": 10.1,
       "oreb_rate": 19.1,
       "ft_rate": 23.1,
+      "rank": 11
+    },
+    {
+      "team": "七六人",
+      "net": 1.2,
+      "off": 112.7,
+      "def": 111.5,
+      "form": -0.36,
+      "pace": 100.1,
+      "efg": 52.8,
+      "tov_pct": 10.3,
+      "oreb_rate": 17.6,
+      "ft_rate": 28.3,
       "rank": 12
     },
     {
@@ -1167,15 +1167,15 @@
     },
     {
       "team": "獨行俠",
-      "net": 0.6,
-      "off": 112.0,
-      "def": 111.4,
-      "form": -2.81,
+      "net": 0.7,
+      "off": 112.7,
+      "def": 112.0,
+      "form": -1.06,
       "pace": 100.6,
       "efg": 53.1,
-      "tov_pct": 13.1,
-      "oreb_rate": 20.5,
-      "ft_rate": 26.0,
+      "tov_pct": 12.8,
+      "oreb_rate": 20.6,
+      "ft_rate": 25.9,
       "rank": 15
     },
     {
@@ -1193,9 +1193,9 @@
     },
     {
       "team": "金塊",
-      "net": -0.3,
+      "net": -0.4,
       "off": 114.5,
-      "def": 114.8,
+      "def": 114.9,
       "form": -1.12,
       "pace": 100.6,
       "efg": 54.1,
@@ -1206,9 +1206,9 @@
     },
     {
       "team": "騎士",
-      "net": -1.1,
+      "net": -1.2,
       "off": 116.4,
-      "def": 117.5,
+      "def": 117.6,
       "form": -1.33,
       "pace": 102.1,
       "efg": 55.0,
@@ -1238,7 +1238,7 @@
       "form": 2.7,
       "pace": 98.3,
       "efg": 53.9,
-      "tov_pct": 14.1,
+      "tov_pct": 14.0,
       "oreb_rate": 19.7,
       "ft_rate": 24.8,
       "rank": 20
@@ -1271,9 +1271,9 @@
     },
     {
       "team": "快艇",
-      "net": -4.7,
+      "net": -4.8,
       "off": 110.1,
-      "def": 114.8,
+      "def": 114.9,
       "form": -0.3,
       "pace": 100.3,
       "efg": 53.6,
@@ -1376,8 +1376,8 @@
   ],
   "elo_rankings": [
     {
-      "team": "七六人",
-      "rating": 1594.9,
+      "team": "馬刺",
+      "rating": 1597.8,
       "rank": 1
     },
     {
@@ -1386,18 +1386,18 @@
       "rank": 2
     },
     {
-      "team": "馬刺",
-      "rating": 1589.7,
-      "rank": 3
-    },
-    {
       "team": "灰狼",
       "rating": 1584.6,
-      "rank": 4
+      "rank": 3
     },
     {
       "team": "湖人",
       "rating": 1583.8,
+      "rank": 4
+    },
+    {
+      "team": "七六人",
+      "rating": 1583.3,
       "rank": 5
     },
     {
@@ -1416,13 +1416,13 @@
       "rank": 8
     },
     {
-      "team": "灰熊",
-      "rating": 1544.3,
+      "team": "老鷹",
+      "rating": 1549.8,
       "rank": 9
     },
     {
-      "team": "老鷹",
-      "rating": 1538.2,
+      "team": "灰熊",
+      "rating": 1544.3,
       "rank": 10
     },
     {
@@ -1432,7 +1432,7 @@
     },
     {
       "team": "獨行俠",
-      "rating": 1521.5,
+      "rating": 1513.5,
       "rank": 12
     },
     {
@@ -1531,70 +1531,246 @@
     "picks": [
       {
         "market": "puckline",
+        "tier": "🔥 強力",
+        "meets_threshold": true,
+        "matchup": "紅翼 @ 棕熊",
+        "start_time": "12/06 02:10",
+        "bet": "棕熊 -1.5",
+        "price": 2.64,
+        "book": "LowVig.ag",
+        "prob": 47.5,
+        "edge": 9.6,
+        "kelly_stake": 30.9,
+        "missing": "狀況: Casey Mittelstadt(待定), David Pastrnak(缺), Elias Lindholm(缺), Mason Appleton(缺), Michael Rasmussen(缺), William Wallinder(待定), Simon Edvinsson(缺), Sam Montembeault(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "💎 頂級",
+        "meets_threshold": true,
+        "matchup": "藍衣 @ 掠食者",
+        "start_time": "12/06 03:10",
+        "bet": "掠食者 -1.5",
+        "price": 3.0,
+        "book": "BetUS",
+        "prob": 47.0,
+        "edge": 13.7,
+        "kelly_stake": 41.0,
+        "missing": "狀況: Denton Mateychuk(待定)"
+      },
+      {
+        "market": "puckline",
+        "tier": "💎 頂級",
+        "meets_threshold": true,
+        "matchup": "惡魔 @ 企鵝",
+        "start_time": "12/06 04:10",
+        "bet": "惡魔 -1.5",
+        "price": 2.74,
+        "book": "LowVig.ag",
+        "prob": 49.5,
+        "edge": 13.0,
+        "kelly_stake": 40.8,
+        "missing": "狀況: Elmer Soderblom(缺), Egor Chinakhov(缺), Nick Robertson(缺), Ryan Graves(缺), Jesper Bratt(缺), Johnathan Kovacevic(缺), Amadeus Lombardi(缺), Anthony Mantha(缺)"
+      },
+      {
+        "market": "puckline",
         "tier": "⭐ 穩定",
         "meets_threshold": true,
-        "matchup": "鯊魚 @ 島人",
-        "start_time": "12/05 08:10",
-        "bet": "島人 -1.5",
-        "price": 2.42,
-        "book": "FanDuel",
-        "prob": 49.7,
-        "edge": 8.4,
-        "kelly_stake": 28.7,
-        "missing": "狀況: Anthony Duclair(缺), Kyle Palmieri(缺), Ryan Pulock(缺), Alexander Romanov(缺), Kiefer Sherwood(缺), Igor Chernyshov(缺), Quentin Musty(缺), Kyle Keyser(缺)"
+        "matchup": "首都人 @ 火焰",
+        "start_time": "12/06 04:40",
+        "bet": "首都人 -1.5",
+        "price": 2.61,
+        "book": "BetOnline.ag",
+        "prob": 46.1,
+        "edge": 7.8,
+        "kelly_stake": 25.2,
+        "missing": "狀況: Brennan Othmann(待定), Jonathan Huberdeau(缺), Kevin Bahl(缺), Rasmus Sandin(缺), Jakob Chychrun(缺), Jordan Kyrou(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "🔥 強力",
+        "meets_threshold": true,
+        "matchup": "閃電 @ 參議員",
+        "start_time": "12/06 08:00",
+        "bet": "參議員 -1.5",
+        "price": 3.08,
+        "book": "BetUS",
+        "prob": 41.7,
+        "edge": 9.2,
+        "kelly_stake": 27.3,
+        "missing": "狀況: William Eklund(缺), Nikita Kucherov(待定), Anthony Cirelli(待定), Brandon Hagel(待定), Sam O'Reilly(待定), Erik Cernak(缺), Victor Hedman(缺), Pontus Holmberg(缺), Conor Geekie(缺)"
       },
       {
         "market": "puckline",
         "tier": "👀 觀察中",
         "meets_threshold": false,
-        "matchup": "軍刀 @ 加人",
-        "start_time": "12/05 10:10",
-        "bet": "軍刀 -1.5",
-        "price": 2.22,
+        "matchup": "楓葉 @ 颶風",
+        "start_time": "12/06 08:10",
+        "bet": "颶風 -1.5",
+        "price": 1.89,
         "book": "Bovada",
-        "prob": 49.4,
-        "edge": 4.4,
-        "kelly_stake": 16.0,
-        "missing": "狀況: Zeev Buium(缺), Filip Chytil(缺), Elias Pettersson(缺), Elias N. Pettersson(待定), Brendan Gallagher(缺), Guillaume Brisebois(缺), Mackenzie MacEachern(缺), Thatcher Demko(缺), Noah Ostlund(缺), Tyson Kozak(缺), Matt Grzelcyk(缺)"
+        "prob": 54.0,
+        "edge": 1.1,
+        "kelly_stake": 4.8,
+        "missing": "狀況: Nikolaj Ehlers(待定), Andrei Svechnikov(待定), Chris Tanev(缺), Cole McWard(缺), Miles Wood(缺), Marshall Rifai(缺), Max Domi(缺), Cade Webber(缺), Elvis Merzlikins(缺), William Villeneuve(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "🔥 強力",
+        "meets_threshold": true,
+        "matchup": "雪崩 @ 遊騎兵",
+        "start_time": "12/06 08:10",
+        "bet": "雪崩 -1.5",
+        "price": 2.8,
+        "book": "DraftKings",
+        "prob": 47.3,
+        "edge": 11.6,
+        "kelly_stake": 36.2,
+        "missing": "狀況: Adam Fox(待定), Pavel Dorofeyev(待定), Gabe Perreault(缺), Oliver Bjorkstrand(缺), Alberts Smits(缺), Joe Veleno(缺), Igor Shesterkin(缺), Aidan Thompson(缺), Adam Sykora(缺), Fedor Svechkov(待定), Zachary L'Heureux(缺), Martin Necas(缺), Nathan MacKinnon(缺), Josh Manson(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "⭐ 穩定",
+        "meets_threshold": true,
+        "matchup": "噴射機 @ 金騎士",
+        "start_time": "12/06 08:10",
+        "bet": "金騎士 -1.5",
+        "price": 2.58,
+        "book": "Bovada",
+        "prob": 46.3,
+        "edge": 7.5,
+        "kelly_stake": 24.6,
+        "missing": "狀況: Mark Stone(缺), Isak Rosen(缺), Dylan DeMelo(缺), Vladislav Namestnikov(缺), Nick Bjugstad(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "⭐ 穩定",
+        "meets_threshold": true,
+        "matchup": "飛人 @ 荒野",
+        "start_time": "12/06 09:10",
+        "bet": "荒野 -1.5",
+        "price": 2.2,
+        "book": "BetUS",
+        "prob": 52.6,
+        "edge": 7.2,
+        "kelly_stake": 26.4,
+        "missing": "狀況: Danila Yurov(缺), Olli Maatta(缺), Nikita Grebenkin(缺)"
       },
       {
         "market": "puckline",
         "tier": "👀 觀察中",
         "meets_threshold": false,
-        "matchup": "海妖 @ 鴨子",
-        "start_time": "12/05 11:10",
-        "bet": "鴨子 -1.5",
-        "price": 2.3,
-        "book": "LowVig.ag",
-        "prob": 43.2,
-        "edge": -0.3,
-        "kelly_stake": 0.0,
-        "missing": "狀況: Roger McQueen(待定), Leo Carlsson(缺), A.J. Greer(缺), Berkly Catton(缺), Bobby McMann(缺), Philipp Grubauer(缺), Jake O'Brien(缺), Jared McCann(缺)"
+        "matchup": "星隊 @ 加人",
+        "start_time": "12/06 11:10",
+        "bet": "加人 +2.5",
+        "price": 1.74,
+        "book": "BetMGM",
+        "prob": 63.5,
+        "edge": 6.1,
+        "kelly_stake": 28.5,
+        "missing": "狀況: Zeev Buium(缺), Filip Chytil(缺), Elias Pettersson(缺), Brendan Gallagher(缺), Guillaume Brisebois(缺), Mackenzie MacEachern(缺), Thatcher Demko(缺), Radek Faksa(缺), Kyle Capobianco(缺), Lian Bichsel(缺), Matt Duchene(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "🔥 強力",
+        "meets_threshold": true,
+        "matchup": "長毛象 @ 國王",
+        "start_time": "12/06 11:10",
+        "bet": "國王 +1.5",
+        "price": 1.38,
+        "book": "MyBookie.ag",
+        "prob": 82.6,
+        "edge": 10.2,
+        "kelly_stake": 73.9,
+        "missing": "狀況: Erik Gustafsson(缺), Jakub Dvorak(缺), Kailer Yamamoto(待定), Nate Schmidt(缺), Mikhail Sergachev(缺), Michael Carcone(缺), John Marino(缺), Nick Schmaltz(缺), Maveric Lamoureux(缺)"
       }
     ],
     "schedule": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "games": [
         {
-          "home": "島人",
-          "away": "鯊魚",
-          "start_time": "12/05 08:10",
+          "home": "棕熊",
+          "away": "紅翼",
+          "start_time": "12/06 02:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "掠食者",
+          "away": "藍衣",
+          "start_time": "12/06 03:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "企鵝",
+          "away": "惡魔",
+          "start_time": "12/06 04:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "火焰",
+          "away": "首都人",
+          "start_time": "12/06 04:40",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "參議員",
+          "away": "閃電",
+          "start_time": "12/06 08:00",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "颶風",
+          "away": "楓葉",
+          "start_time": "12/06 08:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "遊騎兵",
+          "away": "雪崩",
+          "start_time": "12/06 08:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "金騎士",
+          "away": "噴射機",
+          "start_time": "12/06 08:10",
+          "status": "未開始",
+          "home_score": null,
+          "away_score": null
+        },
+        {
+          "home": "荒野",
+          "away": "飛人",
+          "start_time": "12/06 09:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
         },
         {
           "home": "加人",
-          "away": "軍刀",
-          "start_time": "12/05 10:10",
+          "away": "星隊",
+          "start_time": "12/06 11:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
         },
         {
-          "home": "鴨子",
-          "away": "海妖",
-          "start_time": "12/05 11:10",
+          "home": "國王",
+          "away": "長毛象",
+          "start_time": "12/06 11:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
@@ -1602,6 +1778,132 @@
       ]
     },
     "history": [
+      {
+        "date": "2026-12-06",
+        "matchup": "紅翼 @ 棕熊",
+        "bet": "棕熊 -1.5",
+        "book": "BetOnline.ag",
+        "price": 2.64,
+        "prob": 47.5,
+        "edge": 9.6,
+        "kelly_stake": 30.9,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "藍衣 @ 掠食者",
+        "bet": "掠食者 -1.5",
+        "book": "BetUS",
+        "price": 3.0,
+        "prob": 47.0,
+        "edge": 13.7,
+        "kelly_stake": 41.0,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "惡魔 @ 企鵝",
+        "bet": "惡魔 -1.5",
+        "book": "BetOnline.ag",
+        "price": 2.74,
+        "prob": 49.5,
+        "edge": 13.0,
+        "kelly_stake": 40.8,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "首都人 @ 火焰",
+        "bet": "首都人 -1.5",
+        "book": "BetOnline.ag",
+        "price": 2.61,
+        "prob": 46.1,
+        "edge": 7.8,
+        "kelly_stake": 25.2,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "閃電 @ 參議員",
+        "bet": "參議員 -1.5",
+        "book": "BetUS",
+        "price": 3.08,
+        "prob": 41.7,
+        "edge": 9.2,
+        "kelly_stake": 27.3,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "雪崩 @ 遊騎兵",
+        "bet": "雪崩 -1.5",
+        "book": "BetUS",
+        "price": 2.8,
+        "prob": 47.3,
+        "edge": 11.6,
+        "kelly_stake": 36.2,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "噴射機 @ 金騎士",
+        "bet": "金騎士 -1.5",
+        "book": "Bovada",
+        "price": 2.58,
+        "prob": 46.3,
+        "edge": 7.5,
+        "kelly_stake": 24.6,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "飛人 @ 荒野",
+        "bet": "荒野 -1.5",
+        "book": "BetUS",
+        "price": 2.2,
+        "prob": 52.6,
+        "edge": 7.2,
+        "kelly_stake": 26.4,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
+      {
+        "date": "2026-12-06",
+        "matchup": "長毛象 @ 國王",
+        "bet": "國王 +1.5",
+        "book": "MyBookie.ag",
+        "price": 1.38,
+        "prob": 82.6,
+        "edge": 10.2,
+        "kelly_stake": 73.9,
+        "result": "待開獎",
+        "league": "nhl",
+        "market": "nhl_puckline",
+        "final_score": null
+      },
       {
         "date": "2026-12-05",
         "matchup": "鯊魚 @ 島人",
@@ -1611,10 +1913,10 @@
         "prob": 49.7,
         "edge": 8.4,
         "kelly_stake": 28.7,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "鯊魚 3 - 2 島人"
       },
       {
         "date": "2026-12-04",
@@ -1895,132 +2197,6 @@
         "league": "nhl",
         "market": "nhl_puckline",
         "final_score": "楓葉 3 - 1 棕熊"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "長毛象 @ 掠食者",
-        "bet": "掠食者 -1.5",
-        "book": "BetRivers",
-        "price": 3.25,
-        "prob": 44.0,
-        "edge": 13.2,
-        "kelly_stake": 38.2,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "長毛象 6 - 5 掠食者"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "黑豹 @ 首都人",
-        "bet": "黑豹 -1.5",
-        "book": "BetRivers",
-        "price": 3.15,
-        "prob": 44.8,
-        "edge": 13.1,
-        "kelly_stake": 38.2,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "黑豹 3 - 2 首都人"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "參議員 @ 閃電",
-        "bet": "閃電 -1.5",
-        "book": "BetUS",
-        "price": 2.88,
-        "prob": 44.0,
-        "edge": 9.3,
-        "kelly_stake": 28.5,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "參議員 6 - 2 閃電"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "雪崩 @ 荒野",
-        "bet": "荒野 -1.5",
-        "book": "BetRivers",
-        "price": 3.1,
-        "prob": 44.5,
-        "edge": 12.2,
-        "kelly_stake": 36.2,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "雪崩 4 - 3 荒野"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "噴射機 @ 島人",
-        "bet": "島人 -1.5",
-        "book": "BetUS",
-        "price": 2.88,
-        "prob": 44.8,
-        "edge": 10.1,
-        "kelly_stake": 31.0,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "噴射機 3 - 1 島人"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "企鵝 @ 軍刀",
-        "bet": "軍刀 -1.5",
-        "book": "BetUS",
-        "price": 2.68,
-        "prob": 45.2,
-        "edge": 7.9,
-        "kelly_stake": 25.1,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "企鵝 6 - 3 軍刀"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "紅翼 @ 藍衣",
-        "bet": "藍衣 -1.5",
-        "book": "BetUS",
-        "price": 3.04,
-        "prob": 40.8,
-        "edge": 7.9,
-        "kelly_stake": 23.7,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "紅翼 2 - 0 藍衣"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "國王 @ 鴨子",
-        "bet": "國王 -1.5",
-        "book": "Bovada",
-        "price": 3.2,
-        "prob": 38.3,
-        "edge": 7.1,
-        "kelly_stake": 20.5,
-        "result": "獲勝",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "國王 5 - 3 鴨子"
-      },
-      {
-        "date": "2026-11-28",
-        "matchup": "遊騎兵 @ 黑鷹",
-        "bet": "遊騎兵 -1.5",
-        "book": "BetUS",
-        "price": 2.56,
-        "prob": 47.6,
-        "edge": 8.5,
-        "kelly_stake": 28.0,
-        "result": "落敗",
-        "league": "nhl",
-        "market": "nhl_puckline",
-        "final_score": "遊騎兵 1 - 2 黑鷹"
       }
     ],
     "performance": {
@@ -2032,10 +2208,10 @@
         "min_sample": 10
       },
       "puckline": {
-        "total_recommendations": 61,
+        "total_recommendations": 62,
         "wins": 22,
-        "win_rate": 36.1,
-        "profit": -77.5,
+        "win_rate": 35.5,
+        "profit": -106.2,
         "min_sample": 10
       },
       "total": {
@@ -2057,12 +2233,12 @@
         "matchup": "雄獅 @ 獵鷹",
         "start_time": "12/07 02:00",
         "bet": "獵鷹 勝",
-        "price": 3.15,
-        "book": "BetRivers",
-        "prob": 33.8,
-        "edge": 2.1,
-        "kelly_stake": 6.0,
-        "missing": "狀況: Zachariah Branch(待定), Jahan Dotson(待定), Cameron Thomas(待定), James Pearce Jr.(待定), Kendal Daniels(待定), Mike Ford Jr.(待定), DeMarcco Hellams(待定), Khalil Herbert(待定), Jammie Robinson(待定), Matthew Bergeron(待定), Billy Bowman Jr.(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Michael Penix Jr.(待定), Jack Strand(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Divine Deablo(待定), Austin Hooper(待定), Derrick Moore(待定), Devin White(待定), Chuck Clark(待定), Malcolm Rodriguez(待定), Isiah Pacheco(缺), Brian Branch(待定), Tate Ratledge(待定), DJ Wonnum(待定), Ennis Rakestraw Jr.(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
+        "price": 3.65,
+        "book": "FanDuel",
+        "prob": 30.6,
+        "edge": 3.2,
+        "kelly_stake": 8.9,
+        "missing": "狀況: Matthew Bergeron(待定), DeMarcco Hellams(待定), Billy Bowman Jr.(缺), Divine Deablo(待定), Jack Strand(待定), Zachariah Branch(待定), Jahan Dotson(缺), Kendal Daniels(待定), James Pearce Jr.(待定), Andy Dalton(待定), Michael Penix Jr.(待定), Cameron Thomas(待定), Mike Ford Jr.(待定), Khalil Herbert(待定), Jammie Robinson(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Tate Ratledge(待定), Ennis Rakestraw Jr.(缺), Derrick Moore(待定), DJ Wonnum(待定), Malcolm Rodriguez(缺), Brian Branch(待定), Isiah Pacheco(缺), Devin White(待定), Chuck Clark(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
       },
       {
         "market": "spread",
@@ -2070,13 +2246,13 @@
         "meets_threshold": false,
         "matchup": "雄獅 @ 獵鷹",
         "start_time": "12/07 02:00",
-        "bet": "雄獅 -5.0",
-        "price": 1.98,
-        "book": "LowVig.ag",
-        "prob": 58.1,
-        "edge": 7.6,
-        "kelly_stake": 30.5,
-        "missing": "狀況: Zachariah Branch(待定), Jahan Dotson(待定), Cameron Thomas(待定), James Pearce Jr.(待定), Kendal Daniels(待定), Mike Ford Jr.(待定), DeMarcco Hellams(待定), Khalil Herbert(待定), Jammie Robinson(待定), Matthew Bergeron(待定), Billy Bowman Jr.(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Michael Penix Jr.(待定), Jack Strand(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Divine Deablo(待定), Austin Hooper(待定), Derrick Moore(待定), Devin White(待定), Chuck Clark(待定), Malcolm Rodriguez(待定), Isiah Pacheco(缺), Brian Branch(待定), Tate Ratledge(待定), DJ Wonnum(待定), Ennis Rakestraw Jr.(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
+        "bet": "雄獅 -6.5",
+        "price": 1.89,
+        "book": "DraftKings",
+        "prob": 56.4,
+        "edge": 3.5,
+        "kelly_stake": 14.9,
+        "missing": "狀況: Matthew Bergeron(待定), DeMarcco Hellams(待定), Billy Bowman Jr.(缺), Divine Deablo(待定), Jack Strand(待定), Zachariah Branch(待定), Jahan Dotson(缺), Kendal Daniels(待定), James Pearce Jr.(待定), Andy Dalton(待定), Michael Penix Jr.(待定), Cameron Thomas(待定), Mike Ford Jr.(待定), Khalil Herbert(待定), Jammie Robinson(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Tate Ratledge(待定), Ennis Rakestraw Jr.(缺), Derrick Moore(待定), DJ Wonnum(待定), Malcolm Rodriguez(缺), Brian Branch(待定), Isiah Pacheco(缺), Devin White(待定), Chuck Clark(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
       },
       {
         "market": "totals",
@@ -2084,13 +2260,13 @@
         "meets_threshold": false,
         "matchup": "雄獅 @ 獵鷹",
         "start_time": "12/07 02:00",
-        "bet": "小分 Under 55.0",
-        "price": 1.92,
-        "book": "LowVig.ag",
-        "prob": 52.3,
-        "edge": 0.2,
-        "kelly_stake": 1.0,
-        "missing": "狀況: Zachariah Branch(待定), Jahan Dotson(待定), Cameron Thomas(待定), James Pearce Jr.(待定), Kendal Daniels(待定), Mike Ford Jr.(待定), DeMarcco Hellams(待定), Khalil Herbert(待定), Jammie Robinson(待定), Matthew Bergeron(待定), Billy Bowman Jr.(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Michael Penix Jr.(待定), Jack Strand(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Divine Deablo(待定), Austin Hooper(待定), Derrick Moore(待定), Devin White(待定), Chuck Clark(待定), Malcolm Rodriguez(待定), Isiah Pacheco(缺), Brian Branch(待定), Tate Ratledge(待定), DJ Wonnum(待定), Ennis Rakestraw Jr.(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
+        "bet": "小分 Under 53.5",
+        "price": 1.94,
+        "book": "DraftKings",
+        "prob": 50.4,
+        "edge": -1.1,
+        "kelly_stake": 0.0,
+        "missing": "狀況: Matthew Bergeron(待定), DeMarcco Hellams(待定), Billy Bowman Jr.(缺), Divine Deablo(待定), Jack Strand(待定), Zachariah Branch(待定), Jahan Dotson(缺), Kendal Daniels(待定), James Pearce Jr.(待定), Andy Dalton(待定), Michael Penix Jr.(待定), Cameron Thomas(待定), Mike Ford Jr.(待定), Khalil Herbert(待定), Jammie Robinson(待定), Olamide Zaccheaus(待定), Charlie Woerner(待定), Jake Moody(待定), Delarrin Turner-Yell(缺), Jam Miller(待定), Cameron Williams(待定), Kyle Pitts Sr.(待定), Drake London(待定), Bijan Robinson(待定), Za'Darius Smith(待定), Tate Ratledge(待定), Ennis Rakestraw Jr.(缺), Derrick Moore(待定), DJ Wonnum(待定), Malcolm Rodriguez(缺), Brian Branch(待定), Isiah Pacheco(缺), Devin White(待定), Chuck Clark(待定), Jack Campbell(缺), Tyrus Wheat(待定), Keith Abney II(待定), Tyler Conklin(待定), Brock Wright(待定), Isaac TeSlaa(待定), Jacob Saylors(待定), Sione Vaki(待定), Jake Bates(待定), Sam LaPorta(待定), Jameson Williams(待定), Jared Goff(待定), Amon-Ra St. Brown(待定), Jahmyr Gibbs(待定), Skyler Gill-Howard(缺), Rock Ya-Sin(待定)"
       },
       {
         "market": "moneyline",
@@ -2099,12 +2275,12 @@
         "matchup": "美洲虎 @ 熊",
         "start_time": "12/07 02:00",
         "bet": "美洲虎 勝",
-        "price": 2.45,
+        "price": 2.46,
         "book": "LowVig.ag",
-        "prob": 42.4,
+        "prob": 42.3,
         "edge": 1.6,
-        "kelly_stake": 5.5,
-        "missing": "狀況: Kyler Gordon(待定), Darnell Wright(待定), Elijah Hicks(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Caleb Williams(待定), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Jakobi Meyers(待定), Parker Washington(待定), Bhayshul Tuten(待定), Dennis Gardeck(待定), Brenton Strange(待定), Kaevon Merriweather(待定), Wyatt Milum(待定), B.J. Green II(缺), Quintin Morris(待定), Jarrian Jones(缺), Caleb Ransaw(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Ameer Abdullah(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Walker Little(缺), Travis Hunter(待定), Josh Cameron(待定), Brian Thomas Jr.(待定), Chris Rodriguez Jr.(待定)"
+        "kelly_stake": 5.4,
+        "missing": "狀況: Darnell Wright(待定), Elijah Hicks(待定), Kyler Gordon(待定), Caleb Williams(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Walker Little(缺), Jarrian Jones(缺), Wyatt Milum(缺), Kaevon Merriweather(待定), Caleb Ransaw(待定), Patrick Mekari(待定), Quintin Morris(待定), Ameer Abdullah(待定), Josh Cameron(待定), Chris Rodriguez Jr.(待定), Jakobi Meyers(待定), Brenton Strange(缺), Bhayshul Tuten(缺), Parker Washington(缺), Dennis Gardeck(待定), B.J. Green II(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Travis Hunter(待定)"
       },
       {
         "market": "spread",
@@ -2113,12 +2289,12 @@
         "matchup": "美洲虎 @ 熊",
         "start_time": "12/07 02:00",
         "bet": "美洲虎 +3.0",
-        "price": 1.95,
-        "book": "Bovada",
+        "price": 1.94,
+        "book": "FanDuel",
         "prob": 59.7,
-        "edge": 8.4,
-        "kelly_stake": 34.5,
-        "missing": "狀況: Kyler Gordon(待定), Darnell Wright(待定), Elijah Hicks(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Caleb Williams(待定), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Jakobi Meyers(待定), Parker Washington(待定), Bhayshul Tuten(待定), Dennis Gardeck(待定), Brenton Strange(待定), Kaevon Merriweather(待定), Wyatt Milum(待定), B.J. Green II(缺), Quintin Morris(待定), Jarrian Jones(缺), Caleb Ransaw(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Ameer Abdullah(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Walker Little(缺), Travis Hunter(待定), Josh Cameron(待定), Brian Thomas Jr.(待定), Chris Rodriguez Jr.(待定)"
+        "edge": 8.1,
+        "kelly_stake": 33.6,
+        "missing": "狀況: Darnell Wright(待定), Elijah Hicks(待定), Kyler Gordon(待定), Caleb Williams(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Walker Little(缺), Jarrian Jones(缺), Wyatt Milum(缺), Kaevon Merriweather(待定), Caleb Ransaw(待定), Patrick Mekari(待定), Quintin Morris(待定), Ameer Abdullah(待定), Josh Cameron(待定), Chris Rodriguez Jr.(待定), Jakobi Meyers(待定), Brenton Strange(缺), Bhayshul Tuten(缺), Parker Washington(缺), Dennis Gardeck(待定), B.J. Green II(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Travis Hunter(待定)"
       },
       {
         "market": "totals",
@@ -2126,13 +2302,13 @@
         "meets_threshold": false,
         "matchup": "美洲虎 @ 熊",
         "start_time": "12/07 02:00",
-        "bet": "大分 Over 44.0",
-        "price": 1.93,
-        "book": "LowVig.ag",
-        "prob": 53.8,
-        "edge": 2.0,
-        "kelly_stake": 8.4,
-        "missing": "狀況: Kyler Gordon(待定), Darnell Wright(待定), Elijah Hicks(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Caleb Williams(待定), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Jakobi Meyers(待定), Parker Washington(待定), Bhayshul Tuten(待定), Dennis Gardeck(待定), Brenton Strange(待定), Kaevon Merriweather(待定), Wyatt Milum(待定), B.J. Green II(缺), Quintin Morris(待定), Jarrian Jones(缺), Caleb Ransaw(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Ameer Abdullah(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Walker Little(缺), Travis Hunter(待定), Josh Cameron(待定), Brian Thomas Jr.(待定), Chris Rodriguez Jr.(待定)"
+        "bet": "大分 Over 43.0",
+        "price": 1.91,
+        "book": "BetUS",
+        "prob": 54.6,
+        "edge": 2.2,
+        "kelly_stake": 9.3,
+        "missing": "狀況: Darnell Wright(待定), Elijah Hicks(待定), Kyler Gordon(待定), Caleb Williams(待定), Salvon Ahmed(待定), Roschon Johnson(待定), Hayden Large(缺), Coby Bryant(缺), Colston Loveland(缺), Jordan McFadden(待定), Jayden Loving(待定), Case Keenum(待定), Cam Lewis(待定), Devin Bush(待定), Dillon Thieneman(待定), Sam Roush(待定), Stephen Carlson(待定), Kalif Raymond(待定), Cairo Santos(待定), Rome Odunze(待定), Luther Burden III(待定), Kyle Monangai(待定), D'Andre Swift(待定), D'Marco Jackson(待定), Tyrique Stevenson Sr.(待定), Walker Little(缺), Jarrian Jones(缺), Wyatt Milum(缺), Kaevon Merriweather(待定), Caleb Ransaw(待定), Patrick Mekari(待定), Quintin Morris(待定), Ameer Abdullah(待定), Josh Cameron(待定), Chris Rodriguez Jr.(待定), Jakobi Meyers(待定), Brenton Strange(缺), Bhayshul Tuten(缺), Parker Washington(缺), Dennis Gardeck(待定), B.J. Green II(缺), LeQuint Allen Jr.(待定), Josh Hines-Allen(待定), Nate Boerkircher(待定), Cam Little(待定), Albert Regis(待定), Matt Dickerson(待定), Danny Striggow(待定), Jalen Huskey(待定), Travis Hunter(待定)"
       },
       {
         "market": "moneyline",
@@ -2141,12 +2317,12 @@
         "matchup": "孟加拉虎 @ 布朗",
         "start_time": "12/07 02:00",
         "bet": "布朗 勝",
-        "price": 4.0,
-        "book": "FanDuel",
+        "price": 3.85,
+        "book": "LowVig.ag",
         "prob": 32.0,
-        "edge": 7.0,
-        "kelly_stake": 18.5,
-        "missing": "狀況: Jerry Jeudy(待定), Mason Graham(待定), KC Concepcion(待定), Grant Delpit(待定), Harold Fannin Jr.(待定), Malachi Corley(待定), Denzel Boston(待定), Elgton Jenkins(待定), Austin Barber(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Derek Barnett(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Tee Higgins(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), B.J. Hill(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定), Dylan Fairchild(待定), Oren Burks(缺)"
+        "edge": 6.0,
+        "kelly_stake": 16.3,
+        "missing": "狀況: Mason Graham(待定), Malachi Corley(缺), Derek Barnett(缺), Elgton Jenkins(待定), Austin Barber(待定), Jerry Jeudy(待定), KC Concepcion(待定), Harold Fannin Jr.(待定), Denzel Boston(待定), Grant Delpit(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Demetrius Knight Jr.(待定), Tee Higgins(待定), B.J. Hill(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Myles Hinton(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定)"
       },
       {
         "market": "spread",
@@ -2156,11 +2332,11 @@
         "start_time": "12/07 02:00",
         "bet": "孟加拉虎 -7.0",
         "price": 1.91,
-        "book": "BetRivers",
+        "book": "MyBookie.ag",
         "prob": 54.0,
         "edge": 1.6,
         "kelly_stake": 6.7,
-        "missing": "狀況: Jerry Jeudy(待定), Mason Graham(待定), KC Concepcion(待定), Grant Delpit(待定), Harold Fannin Jr.(待定), Malachi Corley(待定), Denzel Boston(待定), Elgton Jenkins(待定), Austin Barber(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Derek Barnett(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Tee Higgins(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), B.J. Hill(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定), Dylan Fairchild(待定), Oren Burks(缺)"
+        "missing": "狀況: Mason Graham(待定), Malachi Corley(缺), Derek Barnett(缺), Elgton Jenkins(待定), Austin Barber(待定), Jerry Jeudy(待定), KC Concepcion(待定), Harold Fannin Jr.(待定), Denzel Boston(待定), Grant Delpit(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Demetrius Knight Jr.(待定), Tee Higgins(待定), B.J. Hill(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Myles Hinton(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定)"
       },
       {
         "market": "totals",
@@ -2168,13 +2344,13 @@
         "meets_threshold": false,
         "matchup": "孟加拉虎 @ 布朗",
         "start_time": "12/07 02:00",
-        "bet": "小分 Under 42.5",
-        "price": 1.98,
-        "book": "LowVig.ag",
-        "prob": 49.6,
-        "edge": -1.0,
-        "kelly_stake": 0.0,
-        "missing": "狀況: Jerry Jeudy(待定), Mason Graham(待定), KC Concepcion(待定), Grant Delpit(待定), Harold Fannin Jr.(待定), Malachi Corley(待定), Denzel Boston(待定), Elgton Jenkins(待定), Austin Barber(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Derek Barnett(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Tee Higgins(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), B.J. Hill(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定), Dylan Fairchild(待定), Oren Burks(缺)"
+        "bet": "大分 Over 40.0",
+        "price": 1.91,
+        "book": "BetUS",
+        "prob": 54.1,
+        "edge": 1.8,
+        "kelly_stake": 7.4,
+        "missing": "狀況: Mason Graham(待定), Malachi Corley(缺), Derek Barnett(缺), Elgton Jenkins(待定), Austin Barber(待定), Jerry Jeudy(待定), KC Concepcion(待定), Harold Fannin Jr.(待定), Denzel Boston(待定), Grant Delpit(待定), Deshaun Watson(缺), Dillon Bell(待定), Maliek Collins(待定), Carson Schwesinger(待定), Tylan Wallace(待定), Raheim Sanders(待定), Dylan Sampson(待定), Andre Szmyt(待定), Dillon Gabriel(待定), Shedeur Sanders(待定), Noah Igbinoghene(待定), Jamree Kromah(待定), Taylen Green(待定), Parker Brailsford(待定), Quinshon Judkins(待定), Demetrius Knight Jr.(待定), Tee Higgins(待定), B.J. Hill(待定), Joe Burrow(待定), Jalen Davis(待定), Dalton Risner(待定), Boye Mafe(待定), Bryan Cook(待定), Drew Sample(待定), Jack Endries(待定), Dohnte Meyers(待定), Colbie Young(待定), Evan McPherson(待定), Myles Hinton(待定), Brian Parker II(待定), Landon Robinson(待定), Mike Gesicki(待定), Andrei Iosivas(待定), Samaje Perine(待定), Chase Brown(待定), Ja'Marr Chase(待定), Kyle Dugger(待定), Cam Grandy(待定), Swayze Bozeman(待定), Dax Hill(待定)"
       },
       {
         "market": "moneyline",
@@ -2183,12 +2359,12 @@
         "matchup": "包裝工 @ 聖徒",
         "start_time": "12/07 02:00",
         "bet": "聖徒 勝",
-        "price": 3.35,
-        "book": "FanDuel",
-        "prob": 34.2,
-        "edge": 4.4,
-        "kelly_stake": 12.5,
-        "missing": "狀況: Noah Fant(待定), Juwan Johnson(待定), Martin Emerson Jr.(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), David Edwards(待定), Tyler Shough(缺), Bryce Lance(待定), Asim Richards(待定), Taliese Fuaga(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), Quincy Riley(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Jonnu Smith(待定), Josh Jacobs(待定), Keisean Nixon(待定), Javon Bullard(待定), Matthew Golden(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Micah Parsons(待定), Chris McClellan(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Zaire Franklin(待定), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
+        "price": 3.3,
+        "book": "LowVig.ag",
+        "prob": 34.3,
+        "edge": 4.0,
+        "kelly_stake": 11.5,
+        "missing": "狀況: Asim Richards(待定), Taliese Fuaga(待定), Quincy Riley(待定), Martin Emerson Jr.(待定), Noah Fant(待定), Juwan Johnson(待定), David Edwards(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), Tyler Shough(缺), Bryce Lance(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Keisean Nixon(待定), Javon Bullard(待定), Zaire Franklin(待定), Micah Parsons(待定), Jonnu Smith(待定), Chris McClellan(待定), Matthew Golden(待定), Josh Jacobs(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
       },
       {
         "market": "spread",
@@ -2196,13 +2372,13 @@
         "meets_threshold": false,
         "matchup": "包裝工 @ 聖徒",
         "start_time": "12/07 02:00",
-        "bet": "聖徒 +6.5",
-        "price": 1.88,
-        "book": "BetRivers",
-        "prob": 54.2,
-        "edge": 1.0,
-        "kelly_stake": 4.2,
-        "missing": "狀況: Noah Fant(待定), Juwan Johnson(待定), Martin Emerson Jr.(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), David Edwards(待定), Tyler Shough(缺), Bryce Lance(待定), Asim Richards(待定), Taliese Fuaga(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), Quincy Riley(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Jonnu Smith(待定), Josh Jacobs(待定), Keisean Nixon(待定), Javon Bullard(待定), Matthew Golden(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Micah Parsons(待定), Chris McClellan(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Zaire Franklin(待定), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
+        "bet": "聖徒 +6.0",
+        "price": 1.92,
+        "book": "LowVig.ag",
+        "prob": 52.8,
+        "edge": 0.7,
+        "kelly_stake": 3.1,
+        "missing": "狀況: Asim Richards(待定), Taliese Fuaga(待定), Quincy Riley(待定), Martin Emerson Jr.(待定), Noah Fant(待定), Juwan Johnson(待定), David Edwards(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), Tyler Shough(缺), Bryce Lance(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Keisean Nixon(待定), Javon Bullard(待定), Zaire Franklin(待定), Micah Parsons(待定), Jonnu Smith(待定), Chris McClellan(待定), Matthew Golden(待定), Josh Jacobs(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
       },
       {
         "market": "totals",
@@ -2213,10 +2389,10 @@
         "bet": "小分 Under 43.5",
         "price": 1.94,
         "book": "FanDuel",
-        "prob": 50.1,
-        "edge": -1.4,
+        "prob": 50.2,
+        "edge": -1.3,
         "kelly_stake": 0.0,
-        "missing": "狀況: Noah Fant(待定), Juwan Johnson(待定), Martin Emerson Jr.(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), David Edwards(待定), Tyler Shough(缺), Bryce Lance(待定), Asim Richards(待定), Taliese Fuaga(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), Quincy Riley(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Jonnu Smith(待定), Josh Jacobs(待定), Keisean Nixon(待定), Javon Bullard(待定), Matthew Golden(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Micah Parsons(待定), Chris McClellan(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Zaire Franklin(待定), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
+        "missing": "狀況: Asim Richards(待定), Taliese Fuaga(待定), Quincy Riley(待定), Martin Emerson Jr.(待定), Noah Fant(待定), Juwan Johnson(待定), David Edwards(待定), Travis Etienne Jr.(待定), Spencer Rattler(待定), Tyler Shough(缺), Bryce Lance(待定), Charlie Smyth(待定), Devaughn Vele(待定), Nathan Shepherd(待定), Audric Estime(待定), Alvin Kamara(待定), Jordyn Tyson(待定), Chris Olave(待定), CJ Donaldson(待定), Zach Wilson(待定), Mike Reid(待定), Pete Werner(待定), Erik McCoy(待定), Jonas Sanker(待定), Danny Stutsman(待定), Kevin Zeitler(待定), Lukas Van Ness(待定), Keisean Nixon(待定), Javon Bullard(待定), Zaire Franklin(待定), Micah Parsons(待定), Jonnu Smith(待定), Chris McClellan(待定), Matthew Golden(待定), Josh Jacobs(待定), Christian Watson(待定), Barryn Sorrell(待定), Jonathan Ford(缺), Donovan Jennings(待定), Jager Burton(待定), Mekhi Becton(待定), Isaiah McDuffie(待定), Evan Williams(待定), Ty'Ron Hopper(待定), Trey Smack(待定), Skyy Moore(待定), Bo Melton(待定), Savion Williams(待定), Chris Brooks(待定), MarShawn Lloyd(待定)"
       },
       {
         "market": "moneyline",
@@ -2225,12 +2401,12 @@
         "matchup": "閃電 @ 海盜",
         "start_time": "12/07 02:00",
         "bet": "閃電 勝",
-        "price": 3.45,
-        "book": "FanDuel",
-        "prob": 34.0,
-        "edge": 5.0,
-        "kelly_stake": 14.1,
-        "missing": "狀況: SirVocea Dennis(待定), Calijah Kancey(待定), Antoine Winfield Jr.(待定), Sean Tucker(待定), Jalen McMillan(缺), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Josh Hayes(缺), Benjamin Morrison(缺), Akheem Mesidor(待定), Tarheeb Still(待定), Tuli Tuipulotu(待定), Keaton Mitchell(待定), David Njoku(待定), Kimani Vidal(待定), Tre' Harris(待定), Justin Herbert(待定), Brenen Thompson(待定), Daiyan Henley(待定), Derius Davis(待定), Dalvin Tomlinson(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定), Quentin Johnston(待定)"
+        "price": 3.5,
+        "book": "BetRivers",
+        "prob": 33.9,
+        "edge": 5.3,
+        "kelly_stake": 14.9,
+        "missing": "狀況: Josh Hayes(缺), Antoine Winfield Jr.(缺), Jalen McMillan(缺), SirVocea Dennis(待定), Calijah Kancey(待定), Sean Tucker(待定), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Benjamin Morrison(缺), Logan Taylor(缺), Brenen Thompson(缺), Daiyan Henley(缺), Derius Davis(缺), Tarheeb Still(待定), Akheem Mesidor(待定), David Njoku(待定), Tre' Harris(待定), Kimani Vidal(缺), Keaton Mitchell(待定), Justin Herbert(待定), Dalvin Tomlinson(待定), Tuli Tuipulotu(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定)"
       },
       {
         "market": "spread",
@@ -2238,13 +2414,13 @@
         "meets_threshold": false,
         "matchup": "閃電 @ 海盜",
         "start_time": "12/07 02:00",
-        "bet": "海盜 -6.0",
-        "price": 1.93,
-        "book": "LowVig.ag",
-        "prob": 55.2,
-        "edge": 3.3,
-        "kelly_stake": 13.9,
-        "missing": "狀況: SirVocea Dennis(待定), Calijah Kancey(待定), Antoine Winfield Jr.(待定), Sean Tucker(待定), Jalen McMillan(缺), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Josh Hayes(缺), Benjamin Morrison(缺), Akheem Mesidor(待定), Tarheeb Still(待定), Tuli Tuipulotu(待定), Keaton Mitchell(待定), David Njoku(待定), Kimani Vidal(待定), Tre' Harris(待定), Justin Herbert(待定), Brenen Thompson(待定), Daiyan Henley(待定), Derius Davis(待定), Dalvin Tomlinson(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定), Quentin Johnston(待定)"
+        "bet": "海盜 -5.5",
+        "price": 1.83,
+        "book": "FanDuel",
+        "prob": 56.5,
+        "edge": 1.9,
+        "kelly_stake": 8.2,
+        "missing": "狀況: Josh Hayes(缺), Antoine Winfield Jr.(缺), Jalen McMillan(缺), SirVocea Dennis(待定), Calijah Kancey(待定), Sean Tucker(待定), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Benjamin Morrison(缺), Logan Taylor(缺), Brenen Thompson(缺), Daiyan Henley(缺), Derius Davis(缺), Tarheeb Still(待定), Akheem Mesidor(待定), David Njoku(待定), Tre' Harris(待定), Kimani Vidal(缺), Keaton Mitchell(待定), Justin Herbert(待定), Dalvin Tomlinson(待定), Tuli Tuipulotu(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定)"
       },
       {
         "market": "totals",
@@ -2253,12 +2429,12 @@
         "matchup": "閃電 @ 海盜",
         "start_time": "12/07 02:00",
         "bet": "大分 Over 40.5",
-        "price": 1.87,
+        "price": 1.88,
         "book": "BetRivers",
-        "prob": 52.8,
-        "edge": -0.7,
+        "prob": 53.0,
+        "edge": -0.2,
         "kelly_stake": 0.0,
-        "missing": "狀況: SirVocea Dennis(待定), Calijah Kancey(待定), Antoine Winfield Jr.(待定), Sean Tucker(待定), Jalen McMillan(缺), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Josh Hayes(缺), Benjamin Morrison(缺), Akheem Mesidor(待定), Tarheeb Still(待定), Tuli Tuipulotu(待定), Keaton Mitchell(待定), David Njoku(待定), Kimani Vidal(待定), Tre' Harris(待定), Justin Herbert(待定), Brenen Thompson(待定), Daiyan Henley(待定), Derius Davis(待定), Dalvin Tomlinson(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定), Quentin Johnston(待定)"
+        "missing": "狀況: Josh Hayes(缺), Antoine Winfield Jr.(缺), Jalen McMillan(缺), SirVocea Dennis(待定), Calijah Kancey(待定), Sean Tucker(待定), Kenny Gainwell(缺), Tykee Smith(待定), Josiah Trotter(待定), Bauer Sharp(待定), Chase McLaughlin(待定), Tez Johnson(待定), Ted Hurst III(待定), Trevor Keegan(待定), Billy Schrauth(待定), DeMonte Capehart(待定), Cade Otton(待定), Chris Godwin Jr.(待定), Emeka Egbuka(待定), Baker Mayfield(待定), Bucky Irving(待定), Elijah Simmons(待定), Christian Rozeboom(待定), Easton Stick(待定), Benjamin Morrison(缺), Logan Taylor(缺), Brenen Thompson(缺), Daiyan Henley(缺), Derius Davis(缺), Tarheeb Still(待定), Akheem Mesidor(待定), David Njoku(待定), Tre' Harris(待定), Kimani Vidal(缺), Keaton Mitchell(待定), Justin Herbert(待定), Dalvin Tomlinson(待定), Tuli Tuipulotu(待定), Travis Burke(待定), Bud Dupree(待定), Scott Matlock(待定), Oronde Gadsden(待定), Charlie Kolar(待定), KeAndre Lambert-Smith(待定), Cameron Dicker(待定), Rashawn Slater(缺), Isas Waxter(待定), Jaleel McLaughlin(待定), Derwin James Jr.(缺), DJ Uiagalelei(待定)"
       },
       {
         "market": "moneyline",
@@ -2267,12 +2443,12 @@
         "matchup": "四九人 @ 巨人",
         "start_time": "12/07 02:00",
         "bet": "巨人 勝",
-        "price": 3.6,
-        "book": "FanDuel",
-        "prob": 33.7,
-        "edge": 5.9,
-        "kelly_stake": 16.3,
-        "missing": "狀況: Francis Mauigoa(待定), Korie Black(缺), Tyrone Tracy Jr.(缺), Dru Phillips(待定), Jameis Winston(待定), Jevon Holland(待定), DJ Reader(待定), Jordan Stout(待定), Cam Skattebo(待定), Malik Nabers(待定), Tyler Nubin(待定), Colton Hood(待定), Tavierre Thomas(待定), Shelby Harris(待定), Von Miller(待定), Abdul Carter(待定), Deonte Banks(待定), Micah McFadden(待定), Patrick Ricard(待定), Elijah Campbell(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Josh Sills(待定), J.C. Davis(待定), Siran Neal(待定), Renardo Green(待定), Jordan Watkins(待定), Mac Jones(待定), Mike Evans(待定), Brock Purdy(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), Deebo Samuel Sr.(待定), DeForest Buckner(待定), C.J. West(待定), Upton Stout(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Dominick Puni(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
+        "price": 3.45,
+        "book": "DraftKings",
+        "prob": 34.1,
+        "edge": 5.1,
+        "kelly_stake": 14.3,
+        "missing": "狀況: Francis Mauigoa(待定), Tavierre Thomas(缺), Elijah Campbell(待定), Deonte Banks(待定), Abdul Carter(待定), Jaxson Dart(缺), Devin Singletary(待定), Jordan Stout(待定), Jameis Winston(待定), Tyrone Tracy Jr.(缺), Malik Nabers(待定), Cam Skattebo(缺), Korie Black(缺), Dru Phillips(待定), Jevon Holland(待定), DJ Reader(待定), Tyler Nubin(待定), Colton Hood(待定), Shelby Harris(待定), Von Miller(待定), Micah McFadden(待定), Patrick Ricard(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Siran Neal(待定), Dominick Puni(待定), Mac Jones(待定), Renardo Green(待定), DeForest Buckner(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), C.J. West(待定), Upton Stout(待定), Jordan Watkins(待定), Deebo Samuel Sr.(缺), Mike Evans(待定), Brock Purdy(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
       },
       {
         "market": "spread",
@@ -2281,12 +2457,12 @@
         "matchup": "四九人 @ 巨人",
         "start_time": "12/07 02:00",
         "bet": "四九人 -6.5",
-        "price": 1.91,
-        "book": "MyBookie.ag",
-        "prob": 52.1,
-        "edge": -0.3,
-        "kelly_stake": 0.0,
-        "missing": "狀況: Francis Mauigoa(待定), Korie Black(缺), Tyrone Tracy Jr.(缺), Dru Phillips(待定), Jameis Winston(待定), Jevon Holland(待定), DJ Reader(待定), Jordan Stout(待定), Cam Skattebo(待定), Malik Nabers(待定), Tyler Nubin(待定), Colton Hood(待定), Tavierre Thomas(待定), Shelby Harris(待定), Von Miller(待定), Abdul Carter(待定), Deonte Banks(待定), Micah McFadden(待定), Patrick Ricard(待定), Elijah Campbell(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Josh Sills(待定), J.C. Davis(待定), Siran Neal(待定), Renardo Green(待定), Jordan Watkins(待定), Mac Jones(待定), Mike Evans(待定), Brock Purdy(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), Deebo Samuel Sr.(待定), DeForest Buckner(待定), C.J. West(待定), Upton Stout(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Dominick Puni(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
+        "price": 1.95,
+        "book": "LowVig.ag",
+        "prob": 51.7,
+        "edge": 0.5,
+        "kelly_stake": 1.9,
+        "missing": "狀況: Francis Mauigoa(待定), Tavierre Thomas(缺), Elijah Campbell(待定), Deonte Banks(待定), Abdul Carter(待定), Jaxson Dart(缺), Devin Singletary(待定), Jordan Stout(待定), Jameis Winston(待定), Tyrone Tracy Jr.(缺), Malik Nabers(待定), Cam Skattebo(缺), Korie Black(缺), Dru Phillips(待定), Jevon Holland(待定), DJ Reader(待定), Tyler Nubin(待定), Colton Hood(待定), Shelby Harris(待定), Von Miller(待定), Micah McFadden(待定), Patrick Ricard(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Siran Neal(待定), Dominick Puni(待定), Mac Jones(待定), Renardo Green(待定), DeForest Buckner(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), C.J. West(待定), Upton Stout(待定), Jordan Watkins(待定), Deebo Samuel Sr.(缺), Mike Evans(待定), Brock Purdy(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
       },
       {
         "market": "totals",
@@ -2295,12 +2471,12 @@
         "matchup": "四九人 @ 巨人",
         "start_time": "12/07 02:00",
         "bet": "大分 Over 45.5",
-        "price": 1.87,
-        "book": "LowVig.ag",
-        "prob": 55.8,
-        "edge": 2.3,
-        "kelly_stake": 9.9,
-        "missing": "狀況: Francis Mauigoa(待定), Korie Black(缺), Tyrone Tracy Jr.(缺), Dru Phillips(待定), Jameis Winston(待定), Jevon Holland(待定), DJ Reader(待定), Jordan Stout(待定), Cam Skattebo(待定), Malik Nabers(待定), Tyler Nubin(待定), Colton Hood(待定), Tavierre Thomas(待定), Shelby Harris(待定), Von Miller(待定), Abdul Carter(待定), Deonte Banks(待定), Micah McFadden(待定), Patrick Ricard(待定), Elijah Campbell(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Josh Sills(待定), J.C. Davis(待定), Siran Neal(待定), Renardo Green(待定), Jordan Watkins(待定), Mac Jones(待定), Mike Evans(待定), Brock Purdy(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), Deebo Samuel Sr.(待定), DeForest Buckner(待定), C.J. West(待定), Upton Stout(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Dominick Puni(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
+        "price": 1.91,
+        "book": "BetUS",
+        "prob": 55.7,
+        "edge": 3.3,
+        "kelly_stake": 13.9,
+        "missing": "狀況: Francis Mauigoa(待定), Tavierre Thomas(缺), Elijah Campbell(待定), Deonte Banks(待定), Abdul Carter(待定), Jaxson Dart(缺), Devin Singletary(待定), Jordan Stout(待定), Jameis Winston(待定), Tyrone Tracy Jr.(缺), Malik Nabers(待定), Cam Skattebo(缺), Korie Black(缺), Dru Phillips(待定), Jevon Holland(待定), DJ Reader(待定), Tyler Nubin(待定), Colton Hood(待定), Shelby Harris(待定), Von Miller(待定), Micah McFadden(待定), Patrick Ricard(待定), Thomas Fidone II(待定), Darnell Mooney(待定), Dominic Zvada(待定), Siran Neal(待定), Dominick Puni(待定), Mac Jones(待定), Renardo Green(待定), DeForest Buckner(待定), Ji'Ayir Brown(待定), Dre Greenlaw(待定), C.J. West(待定), Upton Stout(待定), Jordan Watkins(待定), Deebo Samuel Sr.(缺), Mike Evans(待定), Brock Purdy(待定), De'Zhaun Stribling(缺), Jacob Cowing(待定), Demarcus Robinson(待定), Nick Bosa(待定), Osa Odighizuwa(待定), Jordan James(待定), Kaelon Black(待定), Keenan Allen(待定), Eddy Pineiro(待定), Enrique Cruz Jr.(待定), Ephesians Prysock(待定), Khalid Kareem(待定)"
       },
       {
         "market": "moneyline",
@@ -2311,10 +2487,10 @@
         "bet": "泰坦 勝",
         "price": 2.8,
         "book": "BetUS",
-        "prob": 36.5,
-        "edge": 0.8,
-        "kelly_stake": 2.4,
-        "missing": "狀況: Alontae Taylor(待定), Carnell Tate(待定), Chimere Dike(待定), Jackson Slater(缺), John Franklin-Myers(待定), Cor'Dale Flott(待定), Dan Moore Jr.(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Calvin Ridley(待定), Xavier Restrepo(待定), Elic Ayomanor(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Chandler Zavala(待定), Fernando Carmona(缺), Amik Robertson(待定), Luke McCaffrey(待定), Austin Ekeler(待定), Treylon Burks(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Dyami Brown(缺), Lucas Patrick(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Ale Kaho(待定), Jayden Daniels(待定)"
+        "prob": 36.7,
+        "edge": 1.0,
+        "kelly_stake": 3.0,
+        "missing": "狀況: Jackson Slater(缺), Dan Moore Jr.(缺), Chandler Zavala(缺), Alontae Taylor(待定), John Franklin-Myers(待定), Xavier Restrepo(待定), Carnell Tate(待定), Calvin Ridley(待定), Elic Ayomanor(待定), Chimere Dike(缺), Cor'Dale Flott(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Fernando Carmona(缺), Lucas Patrick(待定), Ale Kaho(缺), Luke McCaffrey(缺), Amik Robertson(缺), Dyami Brown(缺), Treylon Burks(待定), Austin Ekeler(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Jayden Daniels(待定)"
       },
       {
         "market": "spread",
@@ -2325,10 +2501,10 @@
         "bet": "指揮官 -3.5",
         "price": 1.95,
         "book": "LowVig.ag",
-        "prob": 55.0,
-        "edge": 3.7,
-        "kelly_stake": 15.1,
-        "missing": "狀況: Alontae Taylor(待定), Carnell Tate(待定), Chimere Dike(待定), Jackson Slater(缺), John Franklin-Myers(待定), Cor'Dale Flott(待定), Dan Moore Jr.(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Calvin Ridley(待定), Xavier Restrepo(待定), Elic Ayomanor(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Chandler Zavala(待定), Fernando Carmona(缺), Amik Robertson(待定), Luke McCaffrey(待定), Austin Ekeler(待定), Treylon Burks(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Dyami Brown(缺), Lucas Patrick(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Ale Kaho(待定), Jayden Daniels(待定)"
+        "prob": 54.7,
+        "edge": 3.4,
+        "kelly_stake": 14.1,
+        "missing": "狀況: Jackson Slater(缺), Dan Moore Jr.(缺), Chandler Zavala(缺), Alontae Taylor(待定), John Franklin-Myers(待定), Xavier Restrepo(待定), Carnell Tate(待定), Calvin Ridley(待定), Elic Ayomanor(待定), Chimere Dike(缺), Cor'Dale Flott(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Fernando Carmona(缺), Lucas Patrick(待定), Ale Kaho(缺), Luke McCaffrey(缺), Amik Robertson(缺), Dyami Brown(缺), Treylon Burks(待定), Austin Ekeler(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Jayden Daniels(待定)"
       },
       {
         "market": "totals",
@@ -2337,12 +2513,12 @@
         "matchup": "指揮官 @ 泰坦",
         "start_time": "12/07 02:00",
         "bet": "大分 Over 42.5",
-        "price": 1.87,
-        "book": "FanDuel",
-        "prob": 57.1,
-        "edge": 3.7,
-        "kelly_stake": 15.8,
-        "missing": "狀況: Alontae Taylor(待定), Carnell Tate(待定), Chimere Dike(待定), Jackson Slater(缺), John Franklin-Myers(待定), Cor'Dale Flott(待定), Dan Moore Jr.(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Calvin Ridley(待定), Xavier Restrepo(待定), Elic Ayomanor(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Chandler Zavala(待定), Fernando Carmona(缺), Amik Robertson(待定), Luke McCaffrey(待定), Austin Ekeler(待定), Treylon Burks(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Dyami Brown(缺), Lucas Patrick(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Ale Kaho(待定), Jayden Daniels(待定)"
+        "price": 1.89,
+        "book": "LowVig.ag",
+        "prob": 56.9,
+        "edge": 4.0,
+        "kelly_stake": 17.0,
+        "missing": "狀況: Jackson Slater(缺), Dan Moore Jr.(缺), Chandler Zavala(缺), Alontae Taylor(待定), John Franklin-Myers(待定), Xavier Restrepo(待定), Carnell Tate(待定), Calvin Ridley(待定), Elic Ayomanor(待定), Chimere Dike(缺), Cor'Dale Flott(待定), Jacob Martin(待定), Anthony Hill Jr.(待定), Terrell Burgess(待定), Daniel Bellinger(待定), Joey Slye(待定), Tatum Bethune(待定), Brandon Crenshaw-Dickson(待定), Nazir Stackhouse(待定), Corey Thornton(待定), Nicholas Singleton(待定), Gunnar Helm(待定), Cam Ward(待定), Tony Pollard(待定), Fernando Carmona(缺), Lucas Patrick(待定), Ale Kaho(缺), Luke McCaffrey(缺), Amik Robertson(缺), Dyami Brown(缺), Treylon Burks(待定), Austin Ekeler(待定), Andrew Wylie(待定), Sam Cosmi(待定), Odafe Oweh(待定), Antonio Williams(缺), Marcus Mariota(待定), Ben Sinnott(待定), Van Jefferson(待定), Nick Cross(待定), Jeremy Reaves(待定), Drew Stevens(待定), Tanoa Togiai(待定), Ricky Barber(待定), Robert Henry Jr.(待定), Chig Okonkwo(待定), Rachaad White(待定), Stefon Diggs(待定), Jacory Croskey-Merritt(待定), Jayden Daniels(待定)"
       },
       {
         "market": "moneyline",
@@ -2352,11 +2528,11 @@
         "start_time": "12/07 05:05",
         "bet": "紅雀 勝",
         "price": 2.85,
-        "book": "BetUS",
-        "prob": 38.3,
-        "edge": 3.2,
-        "kelly_stake": 9.9,
-        "missing": "狀況: Harrison Wallace III(待定), Jeremiyah Love(缺), Max Melton(待定), Zaven Collins(待定), Bam Knight(待定), Carson Beck(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Kedon Slovis(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Tyler Allgeier(待定), Trey McBride(待定), Joey Aguilar(待定), Tank Bigsby(缺), Will Shipley(待定), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Dallas Goedert(待定), Gabe Hall(待定), Jonathan Jones(待定), Cooper DeJean(待定), Marcus Epps(待定), Drew Kendall(待定), Smael Mondon Jr.(待定), Markel Bell(待定), Arnold Ebiketie(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定), Darius Cooper(待定)"
+        "book": "BetRivers",
+        "prob": 39.4,
+        "edge": 4.3,
+        "kelly_stake": 13.3,
+        "missing": "狀況: Zaven Collins(待定), Jeremiyah Love(缺), Evan Hull(待定), Harrison Wallace III(待定), Tyler Allgeier(待定), Bam Knight(缺), Carson Beck(缺), Kedon Slovis(待定), Max Melton(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Trey McBride(待定), Arnold Ebiketie(待定), Jonathan Jones(缺), Cooper DeJean(待定), Marcus Epps(缺), Jalen Hurts(缺), Tank Bigsby(缺), Will Shipley(待定), Smael Mondon Jr.(待定), Drew Kendall(待定), Markel Bell(待定), Dallas Goedert(缺), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Gabe Hall(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定)"
       },
       {
         "market": "spread",
@@ -2364,13 +2540,13 @@
         "meets_threshold": false,
         "matchup": "老鷹 @ 紅雀",
         "start_time": "12/07 05:05",
-        "bet": "老鷹 -4.5",
-        "price": 1.99,
-        "book": "LowVig.ag",
-        "prob": 50.1,
-        "edge": -0.2,
+        "bet": "老鷹 -3.5",
+        "price": 1.89,
+        "book": "DraftKings",
+        "prob": 52.3,
+        "edge": -0.6,
         "kelly_stake": 0.0,
-        "missing": "狀況: Harrison Wallace III(待定), Jeremiyah Love(缺), Max Melton(待定), Zaven Collins(待定), Bam Knight(待定), Carson Beck(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Kedon Slovis(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Tyler Allgeier(待定), Trey McBride(待定), Joey Aguilar(待定), Tank Bigsby(缺), Will Shipley(待定), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Dallas Goedert(待定), Gabe Hall(待定), Jonathan Jones(待定), Cooper DeJean(待定), Marcus Epps(待定), Drew Kendall(待定), Smael Mondon Jr.(待定), Markel Bell(待定), Arnold Ebiketie(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定), Darius Cooper(待定)"
+        "missing": "狀況: Zaven Collins(待定), Jeremiyah Love(缺), Evan Hull(待定), Harrison Wallace III(待定), Tyler Allgeier(待定), Bam Knight(缺), Carson Beck(缺), Kedon Slovis(待定), Max Melton(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Trey McBride(待定), Arnold Ebiketie(待定), Jonathan Jones(缺), Cooper DeJean(待定), Marcus Epps(缺), Jalen Hurts(缺), Tank Bigsby(缺), Will Shipley(待定), Smael Mondon Jr.(待定), Drew Kendall(待定), Markel Bell(待定), Dallas Goedert(缺), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Gabe Hall(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定)"
       },
       {
         "market": "totals",
@@ -2378,13 +2554,13 @@
         "meets_threshold": false,
         "matchup": "老鷹 @ 紅雀",
         "start_time": "12/07 05:05",
-        "bet": "大分 Over 38.0",
-        "price": 1.93,
-        "book": "LowVig.ag",
-        "prob": 54.7,
-        "edge": 2.9,
-        "kelly_stake": 12.0,
-        "missing": "狀況: Harrison Wallace III(待定), Jeremiyah Love(缺), Max Melton(待定), Zaven Collins(待定), Bam Knight(待定), Carson Beck(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Kedon Slovis(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Tyler Allgeier(待定), Trey McBride(待定), Joey Aguilar(待定), Tank Bigsby(缺), Will Shipley(待定), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Dallas Goedert(待定), Gabe Hall(待定), Jonathan Jones(待定), Cooper DeJean(待定), Marcus Epps(待定), Drew Kendall(待定), Smael Mondon Jr.(待定), Markel Bell(待定), Arnold Ebiketie(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定), Darius Cooper(待定)"
+        "bet": "大分 Over 37.5",
+        "price": 1.86,
+        "book": "DraftKings",
+        "prob": 55.7,
+        "edge": 2.0,
+        "kelly_stake": 8.6,
+        "missing": "狀況: Zaven Collins(待定), Jeremiyah Love(缺), Evan Hull(待定), Harrison Wallace III(待定), Tyler Allgeier(待定), Bam Knight(缺), Carson Beck(缺), Kedon Slovis(待定), Max Melton(待定), Josh Johnson(待定), Zachary Carter(待定), Eku Leota(待定), Mack Wilson Sr.(待定), Budda Baker(待定), Reggie Virgil(待定), Ke'Shawn Williams(待定), Jon Gaines II(待定), Elijah Higgins(待定), Chad Ryland(待定), Cody Simon(缺), Zay Jones(待定), Starling Thomas V(待定), Kingsley Eguakun(待定), Simi Fehoko(待定), Trey McBride(待定), Arnold Ebiketie(待定), Jonathan Jones(缺), Cooper DeJean(待定), Marcus Epps(缺), Jalen Hurts(缺), Tank Bigsby(缺), Will Shipley(待定), Smael Mondon Jr.(待定), Drew Kendall(待定), Markel Bell(待定), Dallas Goedert(缺), DeVonta Smith(待定), Saquon Barkley(待定), Michael Carter II(待定), Gabe Hall(待定), A.J. Epenesa(待定), Ajani Cornelius(待定), Grant Calcaterra(待定), Cole Payton(待定), Byron Young(待定), Jeremiah Trotter Jr.(待定), Eli Stowers(待定), Zach Ertz(待定), Johnny Mundt(待定), Elijah Moore(待定)"
       },
       {
         "market": "moneyline",
@@ -2393,12 +2569,12 @@
         "matchup": "海豚 @ 野馬",
         "start_time": "12/07 05:05",
         "bet": "海豚 勝",
-        "price": 12.0,
+        "price": 13.0,
         "book": "FanDuel",
-        "prob": 17.8,
-        "edge": 9.4,
-        "kelly_stake": 20.6,
-        "missing": "狀況: Ja'Quan McMillian(待定), Taylor Rapp(待定), RJ Harvey(缺), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Caleb Lohner(缺), Greg Dulcich(待定), Ollie Gordon II(待定), Jalen Reagor(待定), Austin Jackson(待定), Jason Marshall Jr.(待定), JuJu Brents(待定), Chris Johnson(待定), Willie Gay Jr.(待定), Jacob Rodriguez(待定), Jared Wayne(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Zayne Anderson(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Bradley Pinion(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定), Malik Willis(缺)"
+        "prob": 17.4,
+        "edge": 9.7,
+        "kelly_stake": 21.0,
+        "missing": "狀況: Caleb Lohner(缺), RJ Harvey(缺), Ja'Quan McMillian(待定), Taylor Rapp(待定), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Bradley Pinion(缺), Austin Jackson(缺), Jacob Rodriguez(待定), Jason Marshall Jr.(待定), Chris Johnson(待定), Willie Gay Jr.(待定), JuJu Brents(待定), Zayne Anderson(待定), Jared Wayne(缺), Greg Dulcich(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Malik Willis(缺), Ollie Gordon II(待定), Jalen Reagor(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定)"
       },
       {
         "market": "spread",
@@ -2406,13 +2582,13 @@
         "meets_threshold": false,
         "matchup": "海豚 @ 野馬",
         "start_time": "12/07 05:05",
-        "bet": "海豚 +16.5",
-        "price": 1.97,
+        "bet": "海豚 +17.0",
+        "price": 1.95,
         "book": "LowVig.ag",
-        "prob": 57.0,
-        "edge": 6.3,
-        "kelly_stake": 25.5,
-        "missing": "狀況: Ja'Quan McMillian(待定), Taylor Rapp(待定), RJ Harvey(缺), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Caleb Lohner(缺), Greg Dulcich(待定), Ollie Gordon II(待定), Jalen Reagor(待定), Austin Jackson(待定), Jason Marshall Jr.(待定), JuJu Brents(待定), Chris Johnson(待定), Willie Gay Jr.(待定), Jacob Rodriguez(待定), Jared Wayne(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Zayne Anderson(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Bradley Pinion(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定), Malik Willis(缺)"
+        "prob": 57.8,
+        "edge": 6.5,
+        "kelly_stake": 26.7,
+        "missing": "狀況: Caleb Lohner(缺), RJ Harvey(缺), Ja'Quan McMillian(待定), Taylor Rapp(待定), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Bradley Pinion(缺), Austin Jackson(缺), Jacob Rodriguez(待定), Jason Marshall Jr.(待定), Chris Johnson(待定), Willie Gay Jr.(待定), JuJu Brents(待定), Zayne Anderson(待定), Jared Wayne(缺), Greg Dulcich(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Malik Willis(缺), Ollie Gordon II(待定), Jalen Reagor(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定)"
       },
       {
         "market": "totals",
@@ -2426,7 +2602,7 @@
         "prob": 52.3,
         "edge": 0.5,
         "kelly_stake": 2.2,
-        "missing": "狀況: Ja'Quan McMillian(待定), Taylor Rapp(待定), RJ Harvey(缺), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Caleb Lohner(缺), Greg Dulcich(待定), Ollie Gordon II(待定), Jalen Reagor(待定), Austin Jackson(待定), Jason Marshall Jr.(待定), JuJu Brents(待定), Chris Johnson(待定), Willie Gay Jr.(待定), Jacob Rodriguez(待定), Jared Wayne(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Zayne Anderson(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Bradley Pinion(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定), Malik Willis(缺)"
+        "missing": "狀況: Caleb Lohner(缺), RJ Harvey(缺), Ja'Quan McMillian(待定), Taylor Rapp(待定), Adam Prentice(待定), Gavin Ortega(待定), Lil'Jordan Humphrey(待定), Dallen Bentley(待定), Sam Ehlinger(待定), Kage Casey(待定), Talanoa Hufanga(待定), Alex Singleton(待定), Adam Trautman(待定), Nate Adkins(待定), Marvin Mims Jr.(待定), Tyler Badie(待定), Troy Franklin(待定), Wil Lutz(待定), Evan Engram(待定), Pat Bryant(待定), Courtland Sutton(待定), Bo Nix(待定), Jaylen Waddle(待定), Jonah Coleman(待定), Sai'vion Jones(缺), Bradley Pinion(缺), Austin Jackson(缺), Jacob Rodriguez(待定), Jason Marshall Jr.(待定), Chris Johnson(待定), Willie Gay Jr.(待定), JuJu Brents(待定), Zayne Anderson(待定), Jared Wayne(缺), Greg Dulcich(待定), Jaylin Simpson(待定), Dante Trader Jr.(待定), Malik Willis(缺), Ollie Gordon II(待定), Jalen Reagor(待定), Aaron Brewer(待定), Jalen Tolbert(待定), Ronnie Harrison Jr.(缺), Malik Washington(缺), DJ Herman(待定), Kaytron Allen(待定), Kevin Coleman Jr.(待定), Jaylen Wright(待定), Chris Bell(待定), Daniel Carlson(待定)"
       },
       {
         "market": "moneyline",
@@ -2439,8 +2615,8 @@
         "book": "BetRivers",
         "prob": 27.1,
         "edge": 7.5,
-        "kelly_stake": 18.7,
-        "missing": "狀況: Carlton Davis III(待定), Mack Hollins(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Christian Elliss(待定), Christian Barmore(待定), Romeo Doubs(缺), Alijah Vera-Tucker(待定), Morgan Moses(待定), Reggie Gilliam(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), Eli Raridon(待定), James Cook III(待定), T.J. Sanders(待定), Christian Benford(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
+        "kelly_stake": 18.8,
+        "missing": "狀況: Christian Barmore(缺), Carlton Davis III(缺), Christian Elliss(待定), Romeo Doubs(缺), Mack Hollins(待定), Reggie Gilliam(待定), Morgan Moses(待定), Charles Woods(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Alijah Vera-Tucker(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), T.J. Sanders(待定), Christian Benford(待定), James Cook III(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
       },
       {
         "market": "spread",
@@ -2448,13 +2624,13 @@
         "meets_threshold": false,
         "matchup": "比爾 @ 愛國者",
         "start_time": "12/07 05:25",
-        "bet": "愛國者 +9.5",
-        "price": 1.93,
+        "bet": "比爾 -8.5",
+        "price": 1.91,
         "book": "BetRivers",
-        "prob": 51.3,
-        "edge": -0.5,
+        "prob": 51.4,
+        "edge": -1.0,
         "kelly_stake": 0.0,
-        "missing": "狀況: Carlton Davis III(待定), Mack Hollins(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Christian Elliss(待定), Christian Barmore(待定), Romeo Doubs(缺), Alijah Vera-Tucker(待定), Morgan Moses(待定), Reggie Gilliam(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), Eli Raridon(待定), James Cook III(待定), T.J. Sanders(待定), Christian Benford(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
+        "missing": "狀況: Christian Barmore(缺), Carlton Davis III(缺), Christian Elliss(待定), Romeo Doubs(缺), Mack Hollins(待定), Reggie Gilliam(待定), Morgan Moses(待定), Charles Woods(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Alijah Vera-Tucker(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), T.J. Sanders(待定), Christian Benford(待定), James Cook III(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
       },
       {
         "market": "totals",
@@ -2462,13 +2638,13 @@
         "meets_threshold": false,
         "matchup": "比爾 @ 愛國者",
         "start_time": "12/07 05:25",
-        "bet": "大分 Over 43.5",
-        "price": 1.88,
+        "bet": "大分 Over 44.0",
+        "price": 1.93,
         "book": "BetRivers",
-        "prob": 56.7,
+        "prob": 55.3,
         "edge": 3.5,
-        "kelly_stake": 14.9,
-        "missing": "狀況: Carlton Davis III(待定), Mack Hollins(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Christian Elliss(待定), Christian Barmore(待定), Romeo Doubs(缺), Alijah Vera-Tucker(待定), Morgan Moses(待定), Reggie Gilliam(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), Eli Raridon(待定), James Cook III(待定), T.J. Sanders(待定), Christian Benford(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
+        "kelly_stake": 14.5,
+        "missing": "狀況: Christian Barmore(缺), Carlton Davis III(缺), Christian Elliss(待定), Romeo Doubs(缺), Mack Hollins(待定), Reggie Gilliam(待定), Morgan Moses(待定), Charles Woods(待定), Jared Wilson(待定), A.J. Brown(缺), Walter Rouse(待定), Alijah Vera-Tucker(待定), Will Campbell(待定), TreVeyon Henderson(缺), Dre'Mont Jones(待定), Efton Chism III(待定), Kyle Williams(待定), Lan Larison(待定), DeMario Douglas(待定), Corey Kiner(待定), Andy Borregales(待定), Drake Maye(缺), Joshua Farmer(待定), Marcus Bryant(待定), Dametrious Crownover(待定), T.J. Sanders(待定), Christian Benford(待定), James Cook III(待定), Joshua Palmer(缺), Mike Danna(待定), Skyler Bell(待定), Jude Bowry(待定), Jalon Kilgore(待定), Greg Gaines(待定), Greg Rousseau(待定), Amani Hooker(待定), Keleki Latu(待定), Tyrell Shavers(待定), Tyler Bass(待定), Ray Davis(待定), Ty Johnson(待定), Keon Coleman(待定), Dawson Knox(待定), Khalil Shakir(待定), DJ Moore(待定), Dalton Kincaid(待定), Josh Allen(待定), Dorian Williams(待定), O'Cyrus Torrence(待定), Spencer Brown(待定)"
       },
       {
         "market": "moneyline",
@@ -2477,12 +2653,12 @@
         "matchup": "黑豹 @ 維京人",
         "start_time": "12/07 05:25",
         "bet": "黑豹 勝",
-        "price": 3.7,
-        "book": "FanDuel",
+        "price": 3.85,
+        "book": "BetRivers",
         "prob": 33.2,
-        "edge": 6.2,
-        "kelly_stake": 16.9,
-        "missing": "狀況: Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Isaiah Rodgers(待定), Blake Cashman(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Christian Darrisaw(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Rasheed Walker(待定), Jaelan Phillips(待定), Bobby Okereke(待定), Jonathon Brooks(待定), Monroe Freeling(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定), Jalen Coker(待定)"
+        "edge": 7.2,
+        "kelly_stake": 19.5,
+        "missing": "狀況: Christian Darrisaw(待定), Isaiah Rodgers(缺), Blake Cashman(缺), Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Rasheed Walker(待定), Monroe Freeling(待定), Bobby Okereke(待定), Feleipe Franks(待定), Jaelan Phillips(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Jonathon Brooks(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定)"
       },
       {
         "market": "spread",
@@ -2496,7 +2672,7 @@
         "prob": 52.9,
         "edge": 1.9,
         "kelly_stake": 7.8,
-        "missing": "狀況: Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Isaiah Rodgers(待定), Blake Cashman(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Christian Darrisaw(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Rasheed Walker(待定), Jaelan Phillips(待定), Bobby Okereke(待定), Jonathon Brooks(待定), Monroe Freeling(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定), Jalen Coker(待定)"
+        "missing": "狀況: Christian Darrisaw(待定), Isaiah Rodgers(缺), Blake Cashman(缺), Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Rasheed Walker(待定), Monroe Freeling(待定), Bobby Okereke(待定), Feleipe Franks(待定), Jaelan Phillips(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Jonathon Brooks(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定)"
       },
       {
         "market": "totals",
@@ -2506,11 +2682,11 @@
         "start_time": "12/07 05:25",
         "bet": "小分 Under 44.5",
         "price": 1.93,
-        "book": "LowVig.ag",
-        "prob": 53.9,
-        "edge": 2.1,
-        "kelly_stake": 8.6,
-        "missing": "狀況: Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Isaiah Rodgers(待定), Blake Cashman(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Christian Darrisaw(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Rasheed Walker(待定), Jaelan Phillips(待定), Bobby Okereke(待定), Jonathon Brooks(待定), Monroe Freeling(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定), Jalen Coker(待定)"
+        "book": "FanDuel",
+        "prob": 54.1,
+        "edge": 2.3,
+        "kelly_stake": 9.6,
+        "missing": "狀況: Christian Darrisaw(待定), Isaiah Rodgers(缺), Blake Cashman(缺), Myles Price(待定), Jordan Addison(待定), Jalen Redmond(待定), Ivan Pace Jr.(待定), Byron Murphy Jr.(待定), James Pierre(待定), Max Bredeson(待定), Gavin Bartholomew(待定), Ben Yurosek(待定), Kyler Murray(待定), Tai Felton(待定), Will Reichard(待定), Cody White(待定), Max Brosmer(待定), Theo Jackson(待定), Kirk Cousins(待定), T.J. Hockenson(待定), Aaron Jones Sr.(待定), Jordan Mason(待定), Justin Jefferson(待定), Carson Wentz(待定), Harrison Smith(待定), Rasheed Walker(待定), Monroe Freeling(待定), Bobby Okereke(待定), Feleipe Franks(待定), Jaelan Phillips(待定), Tommy Tremble(待定), Darren Waller(待定), Patrick Jones II(待定), Jonathon Brooks(待定), Xavier Legette(缺), Will Lee III(待定), Ryan Fitzgerald(待定), John Metchie III(待定), Mitchell Evans(待定), Trevor Etienne(待定), Jaycee Horn(缺), Tershawn Wharton(待定), Zakee Wheatley(待定), Tyrel Dodson(待定), TeRah Edwards(待定), Marco Wilson(待定), Haynes King(待定), Sam Hecht(待定), Bryce Young(待定), Tetairoa McMillan(待定)"
       },
       {
         "market": "moneyline",
@@ -2521,10 +2697,10 @@
         "bet": "鋼人 勝",
         "price": 2.15,
         "book": "BetUS",
-        "prob": 48.5,
-        "edge": 2.0,
-        "kelly_stake": 7.5,
-        "missing": "狀況: Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Brandin Echols(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Rico Dowdle(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kayshon Boutte(待定), Will Anderson Jr.(待定), David Montgomery(待定), Marvin Harrison Jr.(待定), Kenneth Murray Jr.(待定), Nikko Remigio(待定), Brevin Jordan(待定), Jake Hummel(待定), Danielle Hunter(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Tank Dell(待定), Woody Marks(待定), Nico Collins(待定), C.J. Stroud(待定), Jake Hansen(待定)"
+        "prob": 48.7,
+        "edge": 2.1,
+        "kelly_stake": 8.0,
+        "missing": "狀況: Jack Sawyer(缺), Brandin Echols(缺), Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Jake Hansen(缺), Jake Hummel(缺), Wade Woodaz(待定), Will Anderson Jr.(待定), Nikko Remigio(缺), Danielle Hunter(缺), Brevin Jordan(待定), Tank Dell(待定), Kayshon Boutte(缺), David Montgomery(待定), Marvin Harrison Jr.(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kenneth Murray Jr.(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Woody Marks(待定), Nico Collins(待定)"
       },
       {
         "market": "spread",
@@ -2534,11 +2710,11 @@
         "start_time": "12/07 09:20",
         "bet": "鋼人 +2.5",
         "price": 1.93,
-        "book": "DraftKings",
-        "prob": 54.0,
-        "edge": 2.2,
-        "kelly_stake": 9.0,
-        "missing": "狀況: Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Brandin Echols(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Rico Dowdle(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kayshon Boutte(待定), Will Anderson Jr.(待定), David Montgomery(待定), Marvin Harrison Jr.(待定), Kenneth Murray Jr.(待定), Nikko Remigio(待定), Brevin Jordan(待定), Jake Hummel(待定), Danielle Hunter(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Tank Dell(待定), Woody Marks(待定), Nico Collins(待定), C.J. Stroud(待定), Jake Hansen(待定)"
+        "book": "BetRivers",
+        "prob": 54.3,
+        "edge": 2.5,
+        "kelly_stake": 10.5,
+        "missing": "狀況: Jack Sawyer(缺), Brandin Echols(缺), Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Jake Hansen(缺), Jake Hummel(缺), Wade Woodaz(待定), Will Anderson Jr.(待定), Nikko Remigio(缺), Danielle Hunter(缺), Brevin Jordan(待定), Tank Dell(待定), Kayshon Boutte(缺), David Montgomery(待定), Marvin Harrison Jr.(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kenneth Murray Jr.(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Woody Marks(待定), Nico Collins(待定)"
       },
       {
         "market": "totals",
@@ -2546,13 +2722,13 @@
         "meets_threshold": false,
         "matchup": "德州人 @ 鋼人",
         "start_time": "12/07 09:20",
-        "bet": "大分 Over 37.5",
-        "price": 1.91,
-        "book": "BetMGM",
-        "prob": 55.3,
-        "edge": 2.9,
-        "kelly_stake": 12.2,
-        "missing": "狀況: Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Brandin Echols(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Rico Dowdle(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kayshon Boutte(待定), Will Anderson Jr.(待定), David Montgomery(待定), Marvin Harrison Jr.(待定), Kenneth Murray Jr.(待定), Nikko Remigio(待定), Brevin Jordan(待定), Jake Hummel(待定), Danielle Hunter(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Tank Dell(待定), Woody Marks(待定), Nico Collins(待定), C.J. Stroud(待定), Jake Hansen(待定)"
+        "bet": "大分 Over 36.5",
+        "price": 1.98,
+        "book": "LowVig.ag",
+        "prob": 56.0,
+        "edge": 5.5,
+        "kelly_stake": 22.2,
+        "missing": "狀況: Jack Sawyer(缺), Brandin Echols(缺), Michael Pittman Jr.(待定), Pat Freiermuth(待定), DK Metcalf(待定), Jaylen Warren(待定), DeShon Elliott(缺), Cole Holcomb(待定), Alex Highsmith(待定), Esezi Otomewo(待定), Riley Nowakowski(待定), Derrick Harmon(缺), Sean Murphy-Bunting(待定), Gabriel Rubio(待定), Drew Allar(待定), Eli Heidenreich(待定), Kaden Wetjen(待定), Payton Wilson(待定), T.J. Watt(待定), Jalen Ramsey(待定), Max Hurleman(待定), Chris Boswell(待定), Roman Wilson(待定), Darnell Washington(待定), Germie Bernard(待定), Jake Hansen(缺), Jake Hummel(缺), Wade Woodaz(待定), Will Anderson Jr.(待定), Nikko Remigio(缺), Danielle Hunter(缺), Brevin Jordan(待定), Tank Dell(待定), Kayshon Boutte(缺), David Montgomery(待定), Marvin Harrison Jr.(待定), Keylan Rutledge(待定), Ed Ingram(待定), Kenneth Murray Jr.(待定), Reed Blankenship(待定), Marlin Klein(待定), Emari Demercado(待定), Xavier Hutchinson(待定), Ka'imi Fairbairn(待定), Azeez Al-Shaair(缺), Blake Fisher(待定), Nate Thomas(待定), Dalton Schultz(待定), Woody Marks(待定), Nico Collins(待定)"
       }
     ],
     "power_rankings": [
@@ -2934,10 +3110,10 @@
         "matchup": "海豚 @ 野馬",
         "bet": "海豚 勝",
         "book": "FanDuel",
-        "price": 12.0,
-        "prob": 17.8,
-        "edge": 9.4,
-        "kelly_stake": 20.6,
+        "price": 13.0,
+        "prob": 17.4,
+        "edge": 9.7,
+        "kelly_stake": 21.0,
         "result": "待開獎",
         "league": "nfl",
         "market": "nfl_moneyline",
