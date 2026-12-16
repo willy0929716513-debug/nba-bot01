@@ -1,6 +1,6 @@
 {
   "version": "V2.0",
-  "generated_at": "2026-12-15 22:12",
+  "generated_at": "2026-12-16 22:11",
   "data_source": "即時數據",
   "run_type": "official",
   "regular_season": {
@@ -8,39 +8,215 @@
     "avg_edge": 0,
     "days": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "label": "今日賽事",
         "picks": [
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "金塊 @ 拓荒者",
-            "start_time": "12/16 12:10",
-            "bet": "拓荒者 +2.0",
-            "price": 1.91,
-            "book": "MyBookie.ag",
-            "prob": 57.8,
-            "edge": 5.5,
-            "kelly_stake": 23.0,
+            "matchup": "熱火 @ 灰熊",
+            "start_time": "12/17 09:10",
+            "bet": "灰熊 +2.5",
+            "price": 1.88,
+            "book": "FanDuel",
+            "prob": 59.6,
+            "edge": 6.4,
+            "kelly_stake": 27.5,
             "missing": "陣容完整",
-            "consensus": "共識線: +1.6",
-            "ou_note": "OU: 模型偏小分 (229.8 vs 市場 232.9) 偏Under",
+            "consensus": "共識線: +1.8",
+            "ou_note": "OU: 模型偏大分 (233.5 vs 市場 227.1) 偏Over",
             "market_implied_prob": null
           },
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "馬刺 @ 騎士",
-            "start_time": "12/16 09:11",
-            "bet": "馬刺 -4.5",
+            "matchup": "快艇 @ 黃蜂",
+            "start_time": "12/17 08:10",
+            "bet": "快艇 +3.5",
+            "price": 1.94,
+            "book": "LowVig.ag",
+            "prob": 57.8,
+            "edge": 6.2,
+            "kelly_stake": 25.6,
+            "missing": "陣容完整",
+            "consensus": "共識線: +3.4",
+            "ou_note": "OU: 模型 214.6 vs 市場 212.8 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "湖人 @ 灰狼",
+            "start_time": "12/17 10:40",
+            "bet": "灰狼 -3.0",
+            "price": 1.95,
+            "book": "Bovada",
+            "prob": 56.6,
+            "edge": 5.3,
+            "kelly_stake": 21.8,
+            "missing": "陣容完整",
+            "consensus": "共識線: -3.1",
+            "ou_note": "OU: 模型 227.5 vs 市場 224.5 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "獨行俠 @ 籃網",
+            "start_time": "12/17 08:40",
+            "bet": "獨行俠 -3.5",
+            "price": 1.93,
+            "book": "BetRivers",
+            "prob": 55.3,
+            "edge": 3.5,
+            "kelly_stake": 14.3,
+            "missing": "陣容完整",
+            "consensus": "共識線: -3.5",
+            "ou_note": "OU: 模型 225.4 vs 市場 225.1 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "勇士 @ 溜馬",
+            "start_time": "12/17 08:10",
+            "bet": "溜馬 -1.5",
+            "price": 1.97,
+            "book": "LowVig.ag",
+            "prob": 53.8,
+            "edge": 3.0,
+            "kelly_stake": 12.3,
+            "missing": "狀況: Butler(缺)",
+            "consensus": "共識線: -1.6",
+            "ou_note": "OU: 模型偏小分 (226.4 vs 市場 232.2) 偏Under",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "國王 @ 雷霆",
+            "start_time": "12/17 09:10",
+            "bet": "國王 +14.0",
+            "price": 1.92,
+            "book": "LowVig.ag",
+            "prob": 54.9,
+            "edge": 2.8,
+            "kelly_stake": 11.7,
+            "missing": "陣容完整",
+            "consensus": "共識線: +13.9",
+            "ou_note": "OU: 模型 224.7 vs 市場 224.6 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "爵士 @ 公牛",
+            "start_time": "12/17 09:10",
+            "bet": "爵士 +1.5",
+            "price": 1.88,
+            "book": "FanDuel",
+            "prob": 55.8,
+            "edge": 2.6,
+            "kelly_stake": 11.0,
+            "missing": "陣容完整",
+            "consensus": "共識線: +0.2",
+            "ou_note": "OU: 模型 234.9 vs 市場 235.9 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "巫師 @ 塞爾提克",
+            "start_time": "12/17 08:10",
+            "bet": "塞爾提克 -11.5",
+            "price": 1.9,
+            "book": "LowVig.ag",
+            "prob": 54.8,
+            "edge": 2.1,
+            "kelly_stake": 9.0,
+            "missing": "陣容完整",
+            "consensus": "共識線: -11.6",
+            "ou_note": "OU: 模型 215.8 vs 市場 218.2 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "尼克 @ 鵜鶘",
+            "start_time": "12/17 09:10",
+            "bet": "鵜鶘 +6.5",
+            "price": 1.88,
+            "book": "FanDuel",
+            "prob": 53.9,
+            "edge": 0.7,
+            "kelly_stake": 2.9,
+            "missing": "陣容完整",
+            "consensus": "共識線: +6.1",
+            "ou_note": "OU: 模型偏大分 (225.9 vs 市場 222.7) 偏Over",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "馬刺 @ 暴龍",
+            "start_time": "12/17 08:40",
+            "bet": "暴龍 +1.5",
             "price": 1.91,
             "book": "MyBookie.ag",
-            "prob": 51.4,
-            "edge": -1.0,
+            "prob": 52.9,
+            "edge": 0.6,
+            "kelly_stake": 2.4,
+            "missing": "陣容完整",
+            "consensus": "共識線: +1.3",
+            "ou_note": "OU: 模型偏大分 (223.4 vs 市場 219.0) 偏Over",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "公鹿 @ 火箭",
+            "start_time": "12/17 09:40",
+            "bet": "火箭 -13.5",
+            "price": 1.85,
+            "book": "BetRivers",
+            "prob": 54.4,
+            "edge": 0.3,
+            "kelly_stake": 1.5,
+            "missing": "陣容完整",
+            "consensus": "共識線: -14.7",
+            "ou_note": "OU: 模型 227.0 vs 市場 228.8 (無明顯偏向)",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "太陽 @ 活塞",
+            "start_time": "12/17 08:10",
+            "bet": "太陽 +5.0",
+            "price": 1.95,
+            "book": "Bovada",
+            "prob": 50.4,
+            "edge": -0.9,
             "kelly_stake": 0.0,
             "missing": "陣容完整",
-            "consensus": "共識線: -4.5",
-            "ou_note": "OU: 模型偏大分 (229.7 vs 市場 224.6) 偏Over",
+            "consensus": "共識線: +4.9",
+            "ou_note": "OU: 模型偏大分 (218.7 vs 市場 215.3) 偏Over",
+            "market_implied_prob": null
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "騎士 @ 魔術",
+            "start_time": "12/17 08:10",
+            "bet": "魔術 -4.0",
+            "price": 1.94,
+            "book": "LowVig.ag",
+            "prob": 50.1,
+            "edge": -1.4,
+            "kelly_stake": 0.0,
+            "missing": "陣容完整",
+            "consensus": "共識線: -4.3",
+            "ou_note": "OU: 模型偏大分 (223.9 vs 市場 218.3) 偏Over",
             "market_implied_prob": null
           }
         ],
@@ -48,31 +224,196 @@
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "馬刺 @ 騎士",
-            "start_time": "12/16 09:11",
-            "bet": "大分 Over 224.5",
+            "matchup": "熱火 @ 灰熊",
+            "start_time": "12/17 09:10",
+            "bet": "大分 Over 226.5",
             "price": 1.91,
-            "book": "MyBookie.ag",
-            "prob": 53.9,
-            "edge": 1.5,
-            "kelly_stake": 6.5,
-            "model_total": 229.7,
-            "market_total": 224.625,
+            "book": "Bovada",
+            "prob": 55.9,
+            "edge": 3.6,
+            "kelly_stake": 15.0,
+            "model_total": 233.5,
+            "market_total": 227.1875,
             "missing": "陣容完整"
           },
           {
             "tier": "👀 觀察中",
             "meets_threshold": false,
-            "matchup": "金塊 @ 拓荒者",
-            "start_time": "12/16 12:10",
-            "bet": "小分 Under 233.0",
+            "matchup": "勇士 @ 溜馬",
+            "start_time": "12/17 08:10",
+            "bet": "小分 Under 232.5",
+            "price": 1.93,
+            "book": "BetMGM",
+            "prob": 54.8,
+            "edge": 3.0,
+            "kelly_stake": 12.4,
+            "model_total": 226.4,
+            "market_total": 232.1875,
+            "missing": "狀況: Butler(缺)"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "騎士 @ 魔術",
+            "start_time": "12/17 08:10",
+            "bet": "大分 Over 218.0",
             "price": 1.93,
             "book": "LowVig.ag",
-            "prob": 52.5,
-            "edge": 0.7,
-            "kelly_stake": 2.7,
-            "model_total": 229.8,
-            "market_total": 232.875,
+            "prob": 54.7,
+            "edge": 2.8,
+            "kelly_stake": 11.8,
+            "model_total": 223.9,
+            "market_total": 218.3125,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "馬刺 @ 暴龍",
+            "start_time": "12/17 08:40",
+            "bet": "大分 Over 218.5",
+            "price": 1.91,
+            "book": "MyBookie.ag",
+            "prob": 54.3,
+            "edge": 1.9,
+            "kelly_stake": 8.0,
+            "model_total": 223.4,
+            "market_total": 219.0625,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "湖人 @ 灰狼",
+            "start_time": "12/17 10:40",
+            "bet": "大分 Over 224.5",
+            "price": 1.98,
+            "book": "LowVig.ag",
+            "prob": 52.2,
+            "edge": 1.7,
+            "kelly_stake": 6.7,
+            "model_total": 227.5,
+            "market_total": 224.5,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "太陽 @ 活塞",
+            "start_time": "12/17 08:10",
+            "bet": "大分 Over 215.0",
+            "price": 1.93,
+            "book": "LowVig.ag",
+            "prob": 53.1,
+            "edge": 1.3,
+            "kelly_stake": 5.3,
+            "model_total": 218.7,
+            "market_total": 215.3125,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "尼克 @ 鵜鶘",
+            "start_time": "12/17 09:10",
+            "bet": "大分 Over 222.5",
+            "price": 1.94,
+            "book": "FanDuel",
+            "prob": 52.8,
+            "edge": 1.2,
+            "kelly_stake": 5.1,
+            "model_total": 225.9,
+            "market_total": 222.75,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "國王 @ 雷霆",
+            "start_time": "12/17 09:10",
+            "bet": "小分 Under 226.0",
+            "price": 1.91,
+            "book": "MyBookie.ag",
+            "prob": 53.1,
+            "edge": 0.8,
+            "kelly_stake": 3.1,
+            "model_total": 224.7,
+            "market_total": 224.375,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "巫師 @ 塞爾提克",
+            "start_time": "12/17 08:10",
+            "bet": "小分 Under 218.5",
+            "price": 1.91,
+            "book": "DraftKings",
+            "prob": 52.4,
+            "edge": 0.1,
+            "kelly_stake": 0.4,
+            "model_total": 215.8,
+            "market_total": 218.125,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "公鹿 @ 火箭",
+            "start_time": "12/17 09:40",
+            "bet": "小分 Under 229.0",
+            "price": 1.93,
+            "book": "LowVig.ag",
+            "prob": 51.7,
+            "edge": -0.1,
+            "kelly_stake": 0.0,
+            "model_total": 227.0,
+            "market_total": 228.8125,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "快艇 @ 黃蜂",
+            "start_time": "12/17 08:10",
+            "bet": "大分 Over 212.5",
+            "price": 1.91,
+            "book": "BetMGM",
+            "prob": 52.0,
+            "edge": -0.3,
+            "kelly_stake": 0.0,
+            "model_total": 214.6,
+            "market_total": 212.875,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "爵士 @ 公牛",
+            "start_time": "12/17 09:10",
+            "bet": "小分 Under 236.5",
+            "price": 1.89,
+            "book": "BetRivers",
+            "prob": 52.1,
+            "edge": -0.8,
+            "kelly_stake": 0.0,
+            "model_total": 234.9,
+            "market_total": 235.8125,
+            "missing": "陣容完整"
+          },
+          {
+            "tier": "👀 觀察中",
+            "meets_threshold": false,
+            "matchup": "獨行俠 @ 籃網",
+            "start_time": "12/17 08:40",
+            "bet": "大分 Over 224.5",
+            "price": 1.91,
+            "book": "Bovada",
+            "prob": 51.5,
+            "edge": -0.9,
+            "kelly_stake": 0.0,
+            "model_total": 225.4,
+            "market_total": 225.125,
             "missing": "陣容完整"
           }
         ]
@@ -963,21 +1304,120 @@
     }
   ],
   "schedule": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "games": [
       {
-        "home": "騎士",
-        "away": "馬刺",
-        "start_time": "12/16 09:11",
+        "home": "塞爾提克",
+        "away": "巫師",
+        "start_time": "12/17 08:10",
         "status": "未開始",
         "home_score": null,
         "away_score": null,
         "has_pick": false
       },
       {
-        "home": "拓荒者",
-        "away": "金塊",
-        "start_time": "12/16 12:10",
+        "home": "黃蜂",
+        "away": "快艇",
+        "start_time": "12/17 08:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "魔術",
+        "away": "騎士",
+        "start_time": "12/17 08:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "活塞",
+        "away": "太陽",
+        "start_time": "12/17 08:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "溜馬",
+        "away": "勇士",
+        "start_time": "12/17 08:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "籃網",
+        "away": "獨行俠",
+        "start_time": "12/17 08:40",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "暴龍",
+        "away": "馬刺",
+        "start_time": "12/17 08:40",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "公牛",
+        "away": "爵士",
+        "start_time": "12/17 09:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "灰熊",
+        "away": "熱火",
+        "start_time": "12/17 09:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "鵜鶘",
+        "away": "尼克",
+        "start_time": "12/17 09:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "雷霆",
+        "away": "國王",
+        "start_time": "12/17 09:10",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "火箭",
+        "away": "公鹿",
+        "start_time": "12/17 09:40",
+        "status": "未開始",
+        "home_score": null,
+        "away_score": null,
+        "has_pick": false
+      },
+      {
+        "home": "灰狼",
+        "away": "湖人",
+        "start_time": "12/17 10:40",
         "status": "未開始",
         "home_score": null,
         "away_score": null,
@@ -990,15 +1430,15 @@
   "power_rankings": [
     {
       "team": "馬刺",
-      "net": 9.8,
+      "net": 9.5,
       "off": 116.0,
-      "def": 106.2,
-      "form": -1.9,
+      "def": 106.5,
+      "form": -2.4,
       "pace": 101.2,
-      "efg": 53.9,
-      "tov_pct": 10.8,
-      "oreb_rate": 20.2,
-      "ft_rate": 28.3,
+      "efg": 53.8,
+      "tov_pct": 10.6,
+      "oreb_rate": 20.1,
+      "ft_rate": 28.6,
       "rank": 1
     },
     {
@@ -1016,9 +1456,9 @@
     },
     {
       "team": "灰狼",
-      "net": 8.3,
+      "net": 8.2,
       "off": 115.7,
-      "def": 107.4,
+      "def": 107.5,
       "form": -0.82,
       "pace": 101.6,
       "efg": 56.0,
@@ -1054,22 +1494,9 @@
       "rank": 5
     },
     {
-      "team": "拓荒者",
-      "net": 4.8,
-      "off": 114.7,
-      "def": 109.9,
-      "form": -2.15,
-      "pace": 102.1,
-      "efg": 53.1,
-      "tov_pct": 13.4,
-      "oreb_rate": 21.1,
-      "ft_rate": 30.0,
-      "rank": 6
-    },
-    {
       "team": "湖人",
-      "net": 4.7,
-      "off": 116.8,
+      "net": 4.6,
+      "off": 116.7,
       "def": 112.1,
       "form": -1.64,
       "pace": 100.8,
@@ -1077,6 +1504,19 @@
       "tov_pct": 13.7,
       "oreb_rate": 21.4,
       "ft_rate": 33.2,
+      "rank": 6
+    },
+    {
+      "team": "拓荒者",
+      "net": 4.2,
+      "off": 114.5,
+      "def": 110.3,
+      "form": -2.31,
+      "pace": 102.0,
+      "efg": 53.0,
+      "tov_pct": 13.5,
+      "oreb_rate": 21.2,
+      "ft_rate": 30.4,
       "rank": 7
     },
     {
@@ -1094,9 +1534,9 @@
     },
     {
       "team": "獨行俠",
-      "net": 3.0,
-      "off": 113.8,
-      "def": 110.8,
+      "net": 2.8,
+      "off": 113.7,
+      "def": 110.9,
       "form": 2.68,
       "pace": 100.4,
       "efg": 53.5,
@@ -1171,6 +1611,19 @@
       "rank": 14
     },
     {
+      "team": "金塊",
+      "net": -0.1,
+      "off": 115.7,
+      "def": 115.8,
+      "form": -1.34,
+      "pace": 100.7,
+      "efg": 54.8,
+      "tov_pct": 11.8,
+      "oreb_rate": 17.7,
+      "ft_rate": 30.0,
+      "rank": 15
+    },
+    {
       "team": "暴龍",
       "net": -0.2,
       "off": 112.2,
@@ -1181,7 +1634,7 @@
       "tov_pct": 11.2,
       "oreb_rate": 21.6,
       "ft_rate": 28.4,
-      "rank": 15
+      "rank": 16
     },
     {
       "team": "魔術",
@@ -1194,19 +1647,6 @@
       "tov_pct": 14.1,
       "oreb_rate": 20.5,
       "ft_rate": 25.4,
-      "rank": 16
-    },
-    {
-      "team": "金塊",
-      "net": -0.6,
-      "off": 115.4,
-      "def": 116.0,
-      "form": -1.14,
-      "pace": 100.6,
-      "efg": 54.8,
-      "tov_pct": 11.7,
-      "oreb_rate": 17.9,
-      "ft_rate": 29.0,
       "rank": 17
     },
     {
@@ -1224,9 +1664,9 @@
     },
     {
       "team": "七六人",
-      "net": -1.6,
+      "net": -1.5,
       "off": 111.0,
-      "def": 112.6,
+      "def": 112.5,
       "form": -3.0,
       "pace": 99.5,
       "efg": 52.4,
@@ -1250,8 +1690,8 @@
     },
     {
       "team": "爵士",
-      "net": -2.5,
-      "off": 112.0,
+      "net": -2.6,
+      "off": 111.9,
       "def": 114.5,
       "form": 1.77,
       "pace": 101.9,
@@ -1260,6 +1700,19 @@
       "oreb_rate": 19.4,
       "ft_rate": 28.2,
       "rank": 21
+    },
+    {
+      "team": "騎士",
+      "net": -3.5,
+      "off": 114.6,
+      "def": 118.1,
+      "form": -3.0,
+      "pace": 101.8,
+      "efg": 54.3,
+      "tov_pct": 12.4,
+      "oreb_rate": 19.5,
+      "ft_rate": 27.0,
+      "rank": 22
     },
     {
       "team": "快艇",
@@ -1272,19 +1725,6 @@
       "tov_pct": 14.6,
       "oreb_rate": 18.3,
       "ft_rate": 27.4,
-      "rank": 22
-    },
-    {
-      "team": "騎士",
-      "net": -3.8,
-      "off": 114.5,
-      "def": 118.3,
-      "form": -3.0,
-      "pace": 101.9,
-      "efg": 54.3,
-      "tov_pct": 12.3,
-      "oreb_rate": 19.6,
-      "ft_rate": 26.5,
       "rank": 23
     },
     {
@@ -1367,9 +1807,9 @@
     },
     {
       "team": "國王",
-      "net": -9.4,
+      "net": -9.5,
       "off": 107.7,
-      "def": 117.1,
+      "def": 117.2,
       "form": 1.2,
       "pace": 101.0,
       "efg": 51.4,
@@ -1382,7 +1822,7 @@
   "elo_rankings": [
     {
       "team": "馬刺",
-      "rating": 1600.2,
+      "rating": 1606.2,
       "rank": 1
     },
     {
@@ -1426,33 +1866,33 @@
       "rank": 9
     },
     {
-      "team": "拓荒者",
-      "rating": 1532.7,
-      "rank": 10
-    },
-    {
       "team": "獨行俠",
       "rating": 1531.2,
-      "rank": 11
+      "rank": 10
     },
     {
       "team": "魔術",
       "rating": 1528.5,
-      "rank": 12
+      "rank": 11
     },
     {
       "team": "活塞",
       "rating": 1526.6,
+      "rank": 12
+    },
+    {
+      "team": "金塊",
+      "rating": 1526.2,
       "rank": 13
+    },
+    {
+      "team": "拓荒者",
+      "rating": 1522.2,
+      "rank": 14
     },
     {
       "team": "勇士",
       "rating": 1518.2,
-      "rank": 14
-    },
-    {
-      "team": "金塊",
-      "rating": 1515.7,
       "rank": 15
     },
     {
@@ -1492,7 +1932,7 @@
     },
     {
       "team": "騎士",
-      "rating": 1454.6,
+      "rating": 1448.5,
       "rank": 23
     },
     {
@@ -1536,224 +1976,92 @@
     "picks": [
       {
         "market": "puckline",
-        "tier": "🔥 強力",
-        "meets_threshold": true,
-        "matchup": "黑豹 @ 棕熊",
-        "start_time": "12/16 08:10",
-        "bet": "棕熊 +1.5",
-        "price": 1.4,
-        "book": "BetMGM",
-        "prob": 82.8,
-        "edge": 11.4,
-        "kelly_stake": 79.8,
-        "missing": "狀況: Hampus Lindholm(待定), Nikita Zadorov(缺), David Pastrnak(缺), Elias Lindholm(缺), Matthew Tkachuk(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "🔥 強力",
-        "meets_threshold": true,
-        "matchup": "火焰 @ 軍刀",
-        "start_time": "12/16 08:10",
-        "bet": "軍刀 -1.5",
-        "price": 2.61,
-        "book": "BetOnline.ag",
-        "prob": 47.5,
-        "edge": 9.2,
-        "kelly_stake": 29.8,
-        "missing": "狀況: Mattias Samuelsson(缺), Noah Ostlund(缺), Jonathan Huberdeau(缺), Brennan Othmann(缺), Kevin Bahl(缺)"
-      },
-      {
-        "market": "puckline",
         "tier": "👀 觀察中",
         "meets_threshold": false,
-        "matchup": "颶風 @ 藍衣",
-        "start_time": "12/16 08:10",
-        "bet": "颶風 -1.5",
-        "price": 2.02,
-        "book": "DraftKings",
-        "prob": 53.0,
-        "edge": 3.5,
-        "kelly_stake": 14.0,
-        "missing": "陣容完整"
-      },
-      {
-        "market": "puckline",
-        "tier": "👀 觀察中",
-        "meets_threshold": false,
-        "matchup": "遊騎兵 @ 惡魔",
-        "start_time": "12/16 08:10",
-        "bet": "惡魔 -1.5",
-        "price": 2.1,
-        "book": "FanDuel",
-        "prob": 50.8,
-        "edge": 3.2,
-        "kelly_stake": 12.3,
-        "missing": "狀況: Evan Rodrigues(待定), Brett Pesce(缺), Cody Glass(缺), Jesper Bratt(缺), Johnathan Kovacevic(缺), Eeli Tolvanen(缺), Pavel Dorofeyev(缺), Gabe Perreault(缺), Alberts Smits(缺), Aidan Thompson(缺), Adam Sykora(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "🔥 強力",
-        "meets_threshold": true,
-        "matchup": "閃電 @ 企鵝",
-        "start_time": "12/16 08:10",
-        "bet": "閃電 -1.5",
-        "price": 3.0,
-        "book": "BetUS",
-        "prob": 45.0,
-        "edge": 11.6,
-        "kelly_stake": 34.9,
-        "missing": "狀況: Trevor van Riemsdyk(缺), Elmer Soderblom(缺), Egor Chinakhov(缺), Nikita Kucherov(待定), Anthony Cirelli(待定), Sam O'Reilly(缺), Emil Lilleberg(缺), Brandon Hagel(缺), Pontus Holmberg(缺), Conor Geekie(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "👀 觀察中",
-        "meets_threshold": false,
-        "matchup": "國王 @ 紅翼",
-        "start_time": "12/16 08:40",
-        "bet": "紅翼 +1.5",
-        "price": 1.4,
-        "book": "BetMGM",
-        "prob": 75.8,
-        "edge": 4.4,
-        "kelly_stake": 30.8,
-        "missing": "狀況: John Gibson(待定), Michael Rasmussen(缺), Mason Appleton(缺), Sam Montembeault(缺), Quinton Byfield(待定)"
-      },
-      {
-        "market": "puckline",
-        "tier": "⭐ 穩定",
-        "meets_threshold": true,
-        "matchup": "楓葉 @ 荒野",
-        "start_time": "12/16 09:10",
-        "bet": "荒野 -1.5",
-        "price": 2.38,
-        "book": "FanDuel",
-        "prob": 49.6,
-        "edge": 7.6,
-        "kelly_stake": 26.1,
-        "missing": "狀況: Yakov Trenin(缺), Kirill Kaprizov(缺), Oliver Ekman-Larsson(缺), Chris Tanev(缺), Marshall Rifai(缺), Cade Webber(缺), Elvis Merzlikins(缺), William Villeneuve(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "👀 觀察中",
-        "meets_threshold": false,
-        "matchup": "海妖 @ 掠食者",
-        "start_time": "12/16 09:10",
-        "bet": "掠食者 -1.5",
-        "price": 2.2,
-        "book": "BetOnline.ag",
-        "prob": 46.4,
-        "edge": 1.0,
-        "kelly_stake": 3.6,
-        "missing": "狀況: Mackie Samoskevich(缺), Berkly Catton(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "🔥 強力",
-        "meets_threshold": true,
-        "matchup": "島人 @ 長毛象",
-        "start_time": "12/16 10:10",
-        "bet": "長毛象 -1.5",
-        "price": 3.0,
-        "book": "BetUS",
-        "prob": 42.6,
-        "edge": 9.3,
-        "kelly_stake": 27.8,
-        "missing": "狀況: Mikhail Sergachev(缺), Michael Carcone(缺), Maveric Lamoureux(缺), Ryan Pulock(缺), Anthony Duclair(缺), Kyle Palmieri(缺)"
-      },
-      {
-        "market": "puckline",
-        "tier": "🔥 強力",
-        "meets_threshold": true,
-        "matchup": "首都人 @ 星隊",
-        "start_time": "12/16 10:40",
-        "bet": "星隊 -1.5",
-        "price": 3.05,
+        "matchup": "遊騎兵 @ 飛人",
+        "start_time": "12/17 08:40",
+        "bet": "飛人 -1.5",
+        "price": 2.73,
         "book": "Bovada",
-        "prob": 44.8,
-        "edge": 12.0,
-        "kelly_stake": 35.6,
-        "missing": "狀況: Tyler Myers(缺), Radek Faksa(缺), Matt Duchene(缺), Lian Bichsel(缺), Jakob Chychrun(缺), Jordan Kyrou(缺)"
+        "prob": 40.7,
+        "edge": 4.0,
+        "kelly_stake": 12.8,
+        "missing": "狀況: Porter Martone(待定), Dan Vladar(缺), Nikita Grebenkin(缺), Eeli Tolvanen(缺), Pavel Dorofeyev(缺), Gabe Perreault(缺), Oliver Bjorkstrand(缺), Alberts Smits(缺), Joe Veleno(缺), Igor Shesterkin(缺), Aidan Thompson(缺), Adam Sykora(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "👀 觀察中",
+        "meets_threshold": false,
+        "matchup": "加人 @ 鴨子",
+        "start_time": "12/17 10:10",
+        "bet": "鴨子 -1.5",
+        "price": 1.91,
+        "book": "BetMGM",
+        "prob": 53.1,
+        "edge": 0.8,
+        "kelly_stake": 3.2,
+        "missing": "狀況: Troy Terry(缺), Tim Washe(缺), Jake DeBrusk(缺), Zeev Buium(缺), Filip Chytil(缺), Guillaume Brisebois(缺), Mackenzie MacEachern(缺), Thatcher Demko(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "👀 觀察中",
+        "meets_threshold": false,
+        "matchup": "島人 @ 雪崩",
+        "start_time": "12/17 10:10",
+        "bet": "島人 +1.5",
+        "price": 1.88,
+        "book": "FanDuel",
+        "prob": 52.5,
+        "edge": -0.7,
+        "kelly_stake": 0.0,
+        "missing": "狀況: Nathan MacKinnon(缺), Josh Manson(缺), Mackenzie Blackwood(缺), Ryan Pulock(缺), Anthony Duclair(缺), Kyle Palmieri(缺), Alexander Romanov(缺)"
+      },
+      {
+        "market": "puckline",
+        "tier": "👀 觀察中",
+        "meets_threshold": false,
+        "matchup": "鯊魚 @ 金騎士",
+        "start_time": "12/17 11:10",
+        "bet": "金騎士 -1.5",
+        "price": 2.06,
+        "book": "FanDuel",
+        "prob": 50.5,
+        "edge": 2.0,
+        "kelly_stake": 7.7,
+        "missing": "狀況: Victor Olofsson(待定), Brett Howden(缺), Igor Chernyshov(缺), Quentin Musty(缺)"
       }
     ],
     "schedule": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "games": [
         {
-          "home": "棕熊",
-          "away": "黑豹",
-          "start_time": "12/16 08:10",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "軍刀",
-          "away": "火焰",
-          "start_time": "12/16 08:10",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "藍衣",
-          "away": "颶風",
-          "start_time": "12/16 08:10",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "惡魔",
+          "home": "飛人",
           "away": "遊騎兵",
-          "start_time": "12/16 08:10",
+          "start_time": "12/17 08:40",
           "status": "未開始",
           "home_score": null,
           "away_score": null
         },
         {
-          "home": "企鵝",
-          "away": "閃電",
-          "start_time": "12/16 08:10",
+          "home": "鴨子",
+          "away": "加人",
+          "start_time": "12/17 10:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
         },
         {
-          "home": "紅翼",
-          "away": "國王",
-          "start_time": "12/16 08:40",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "荒野",
-          "away": "楓葉",
-          "start_time": "12/16 09:10",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "掠食者",
-          "away": "海妖",
-          "start_time": "12/16 09:10",
-          "status": "未開始",
-          "home_score": null,
-          "away_score": null
-        },
-        {
-          "home": "長毛象",
+          "home": "雪崩",
           "away": "島人",
-          "start_time": "12/16 10:10",
+          "start_time": "12/17 10:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
         },
         {
-          "home": "星隊",
-          "away": "首都人",
-          "start_time": "12/16 10:40",
+          "home": "金騎士",
+          "away": "鯊魚",
+          "start_time": "12/17 11:10",
           "status": "未開始",
           "home_score": null,
           "away_score": null
@@ -1770,10 +2078,10 @@
         "prob": 82.8,
         "edge": 11.4,
         "kelly_stake": 79.8,
-        "result": "待開獎",
+        "result": "獲勝",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "黑豹 3 - 4 棕熊"
       },
       {
         "date": "2026-12-16",
@@ -1784,10 +2092,10 @@
         "prob": 47.5,
         "edge": 9.2,
         "kelly_stake": 29.8,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "火焰 3 - 4 軍刀"
       },
       {
         "date": "2026-12-16",
@@ -1798,10 +2106,10 @@
         "prob": 45.0,
         "edge": 11.6,
         "kelly_stake": 34.9,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "閃電 2 - 6 企鵝"
       },
       {
         "date": "2026-12-16",
@@ -1812,10 +2120,10 @@
         "prob": 49.6,
         "edge": 7.6,
         "kelly_stake": 26.1,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "楓葉 2 - 3 荒野"
       },
       {
         "date": "2026-12-16",
@@ -1826,10 +2134,10 @@
         "prob": 42.6,
         "edge": 9.3,
         "kelly_stake": 27.8,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "島人 3 - 2 長毛象"
       },
       {
         "date": "2026-12-16",
@@ -1840,10 +2148,10 @@
         "prob": 44.8,
         "edge": 12.0,
         "kelly_stake": 35.6,
-        "result": "待開獎",
+        "result": "落敗",
         "league": "nhl",
         "market": "nhl_puckline",
-        "final_score": null
+        "final_score": "首都人 3 - 1 星隊"
       },
       {
         "date": "2026-12-15",
@@ -2191,10 +2499,10 @@
         "min_sample": 10
       },
       "puckline": {
-        "total_recommendations": 92,
-        "wins": 32,
-        "win_rate": 34.8,
-        "profit": -242.6,
+        "total_recommendations": 98,
+        "wins": 33,
+        "win_rate": 33.7,
+        "profit": -364.9,
         "min_sample": 10
       },
       "total": {
@@ -2216,12 +2524,12 @@
         "matchup": "四九人 @ 閃電",
         "start_time": "12/18 09:15",
         "bet": "閃電 勝",
-        "price": 6.6,
+        "price": 6.4,
         "book": "FanDuel",
-        "prob": 19.4,
-        "edge": 4.3,
-        "kelly_stake": 10.1,
-        "missing": "狀況: Kimani Vidal(待定), Tre' Harris(待定), Daiyan Henley(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Derwin James Jr.(缺), David Njoku(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Teair Tart(待定), Tarheeb Still(待定), Brenen Thompson(缺), Deommodore Lenoir(待定), Dre Greenlaw(待定), Mac Jones(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Deebo Samuel Sr.(待定), Mike Evans(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定), Kurtis Rourke(待定), Brandin Cooks(待定), De'Zhaun Stribling(缺), Ji'Ayir Brown(待定), Fred Warner(待定)"
+        "prob": 20.1,
+        "edge": 4.5,
+        "kelly_stake": 10.7,
+        "missing": "狀況: KeAndre Lambert-Smith(待定), Rashawn Slater(缺), Derwin James Jr.(缺), Daiyan Henley(待定), Kimani Vidal(待定), David Njoku(待定), Tre' Harris(待定), Scott Matlock(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Jordan James(待定), Luke Farrell(待定), Demarcus Robinson(待定), Jordan Watkins(待定), Mac Jones(待定), Deommodore Lenoir(待定), De'Zhaun Stribling(缺), Deebo Samuel Sr.(待定), Mike Evans(待定), Dre Greenlaw(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定)"
       },
       {
         "market": "spread",
@@ -2229,13 +2537,13 @@
         "meets_threshold": false,
         "matchup": "四九人 @ 閃電",
         "start_time": "12/18 09:15",
-        "bet": "四九人 -11.0",
-        "price": 1.93,
+        "bet": "四九人 -10.5",
+        "price": 1.96,
         "book": "LowVig.ag",
-        "prob": 57.4,
-        "edge": 5.6,
-        "kelly_stake": 23.1,
-        "missing": "狀況: Kimani Vidal(待定), Tre' Harris(待定), Daiyan Henley(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Derwin James Jr.(缺), David Njoku(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Teair Tart(待定), Tarheeb Still(待定), Brenen Thompson(缺), Deommodore Lenoir(待定), Dre Greenlaw(待定), Mac Jones(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Deebo Samuel Sr.(待定), Mike Evans(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定), Kurtis Rourke(待定), Brandin Cooks(待定), De'Zhaun Stribling(缺), Ji'Ayir Brown(待定), Fred Warner(待定)"
+        "prob": 58.0,
+        "edge": 7.0,
+        "kelly_stake": 28.5,
+        "missing": "狀況: KeAndre Lambert-Smith(待定), Rashawn Slater(缺), Derwin James Jr.(缺), Daiyan Henley(待定), Kimani Vidal(待定), David Njoku(待定), Tre' Harris(待定), Scott Matlock(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Jordan James(待定), Luke Farrell(待定), Demarcus Robinson(待定), Jordan Watkins(待定), Mac Jones(待定), Deommodore Lenoir(待定), De'Zhaun Stribling(缺), Deebo Samuel Sr.(待定), Mike Evans(待定), Dre Greenlaw(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定)"
       },
       {
         "market": "totals",
@@ -2243,13 +2551,13 @@
         "meets_threshold": false,
         "matchup": "四九人 @ 閃電",
         "start_time": "12/18 09:15",
-        "bet": "小分 Under 50.0",
-        "price": 1.95,
-        "book": "Bovada",
-        "prob": 50.4,
-        "edge": -0.9,
-        "kelly_stake": 0.0,
-        "missing": "狀況: Kimani Vidal(待定), Tre' Harris(待定), Daiyan Henley(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Derwin James Jr.(缺), David Njoku(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Teair Tart(待定), Tarheeb Still(待定), Brenen Thompson(缺), Deommodore Lenoir(待定), Dre Greenlaw(待定), Mac Jones(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Deebo Samuel Sr.(待定), Mike Evans(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定), Kurtis Rourke(待定), Brandin Cooks(待定), De'Zhaun Stribling(缺), Ji'Ayir Brown(待定), Fred Warner(待定)"
+        "bet": "小分 Under 51.0",
+        "price": 1.91,
+        "book": "BetUS",
+        "prob": 52.4,
+        "edge": 0.0,
+        "kelly_stake": 0.1,
+        "missing": "狀況: KeAndre Lambert-Smith(待定), Rashawn Slater(缺), Derwin James Jr.(缺), Daiyan Henley(待定), Kimani Vidal(待定), David Njoku(待定), Tre' Harris(待定), Scott Matlock(待定), Derius Davis(待定), Charlie Kolar(待定), Cameron Dicker(待定), Denzel Perryman(缺), Isas Waxter(待定), Greg Desrosiers Jr.(待定), Travis Burke(待定), Alex Harkey(待定), Keaton Mitchell(待定), Oronde Gadsden(待定), Justin Herbert(待定), Omarion Hampton(待定), Ladd McConkey(待定), Quentin Johnston(待定), Jaleel McLaughlin(待定), Jake Browning(待定), Logan Taylor(待定), Jordan James(待定), Luke Farrell(待定), Demarcus Robinson(待定), Jordan Watkins(待定), Mac Jones(待定), Deommodore Lenoir(待定), De'Zhaun Stribling(缺), Deebo Samuel Sr.(待定), Mike Evans(待定), Dre Greenlaw(待定), Dominick Puni(待定), Upton Stout(待定), Garret Wallow(待定), Siran Neal(待定), Luke Gifford(待定), Eddy Pineiro(待定), Keenan Allen(待定), Ephesians Prysock(待定), Khalid Kareem(待定), Jacob Cowing(待定), Enrique Cruz Jr.(待定), George Kittle(待定), Brock Purdy(待定), Christian McCaffrey(待定), Kaelon Black(待定)"
       }
     ],
     "power_rankings": [
