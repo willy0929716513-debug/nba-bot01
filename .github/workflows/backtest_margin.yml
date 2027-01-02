@@ -1,12 +1,15 @@
 name: Backtest Calibration
 
 # Manual diagnostic, not part of the daily pipeline. Triggers on a push
-# that touches either backtest script (same push-trigger mechanism
+# that touches any backtest script (same push-trigger mechanism
 # nba_odds_bot.yml uses, since the external scheduler's GitHub
 # integration can dispatch via a content push but not via the
-# workflow_dispatch API), or a manual click in the Actions UI. Runs
-# both scripts every time regardless of which one changed, so editing
-# either one re-validates both against current data.
+# workflow_dispatch API), or a manual click in the Actions UI. Runs the
+# NBA pair every time regardless of which one changed, so editing either
+# one re-validates both against current data. The NHL script is
+# independent (ESPN's free scoreboard, no BALLDONTLIE_KEY needed) and
+# runs as its own step so a balldontlie outage/rate-limit can't take it
+# down too.
 on:
   push:
     branches: [main]
@@ -14,6 +17,7 @@ on:
       - 'scripts/backtest_margin_calibration.py'
       - 'scripts/backtest_total_calibration.py'
       - 'scripts/run_backtests.py'
+      - 'scripts/backtest_nhl_margin_calibration.py'
   workflow_dispatch:
 
 jobs:
@@ -31,7 +35,10 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Run backtests
+      - name: Run NBA backtests
         env:
           BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
         run: python scripts/run_backtests.py
+
+      - name: Run NHL margin backtest
+        run: python scripts/backtest_nhl_margin_calibration.py
