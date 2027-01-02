@@ -10,7 +10,7 @@ that entirely instead of just adding more retries/waiting.
 
 Run manually: `python scripts/run_backtests.py` (needs BALLDONTLIE_KEY).
 
-Last manually triggered via a content push: 2026-11-29T00:00:00Z
+Last manually triggered via a content push: 2027-01-02T13:33:54Z
 """
 import sys
 import os
