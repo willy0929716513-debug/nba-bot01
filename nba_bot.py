@@ -78,30 +78,32 @@ SUMMER_LEAGUE_ESPN_SLUGS = [
 EDGE_THRESHOLD   = 0.08
 MODEL_WEIGHT     = 0.35
 MARKET_WEIGHT    = 0.65
-# Re-backtested 2026-11-29 (scripts/run_backtests.py, 208 out-of-sample
-# games this season, ratings computed only from strictly earlier games,
-# never the game's own result): empirical std of predict_margin()'s
-# residuals is 14.38 against the previous 15.71 assumption, which put
-# 73.1% of games within +/-15.7 where a well-calibrated std puts ~68%.
-# Not a guess and not picked to make any backtest look more profitable --
-# this is the same measured-not-assumed correction the 13.0 -> 15.71 move
-# documented below was, just the next data point in the same series.
-DYNAMIC_STD_BASE = 14.38
+# Re-backtested 2027-01-02 (scripts/run_backtests.py, 422 out-of-sample
+# games this season -- up from 208 on 2026-11-29 -- ratings computed only
+# from strictly earlier games, never the game's own result): empirical
+# std of predict_margin()'s residuals is 14.49 against the previous 14.38
+# assumption, which put 71.1% of games within +/-14.4 where a
+# well-calibrated std puts ~68%. Barely moved from the last measurement
+# (14.38 -> 14.49) now that the sample has roughly doubled, so this is
+# mostly confirming the prior number rather than correcting it -- still
+# the same measured-not-assumed series as the 13.0 -> 15.71 -> 14.38 move
+# documented below.
+DYNAMIC_STD_BASE = 14.49
 HOME_ADVANTAGE   = 2.8
 MAX_SPREAD       = 15.0
 MIN_SPREAD       = 3.0
 MIN_PRICE        = 1.75
 MAX_PRICE        = 2.15
-# Re-backtested 2026-11-29 (scripts/run_backtests.py, same 208-game
-# out-of-sample set as DYNAMIC_STD_BASE above): empirical std of
-# predict_total()'s residuals is 19.39 against the previous 15.0 starting
-# assumption (set before any real totals backtest existed), which put
-# only 54.8% of games within +/-15.0 where a well-calibrated std puts
-# ~68% -- the model was meaningfully overconfident on totals, consistent
-# with real settled totals performance separately showing predicted
-# confidence not tracking actual outcomes. Now a measured number, not a
-# guess relative to the margin side's own std.
-TOTAL_STD_BASE   = 19.39
+# Re-backtested 2027-01-02 (scripts/run_backtests.py, same 422-game
+# out-of-sample set as DYNAMIC_STD_BASE above -- up from 208 on
+# 2026-11-29): empirical std of predict_total()'s residuals is now 18.18,
+# down from the 19.39 measured on 2026-11-29, which by comparison was
+# putting 72.7% of games within +/-19.4 where a well-calibrated std puts
+# ~68% -- i.e. that assumption had since drifted slightly too wide rather
+# than too narrow. Tightening back down to the freshly measured 18.18
+# moves coverage back toward the ~68% target; still a measured number
+# each time, not a guess relative to the margin side's own std.
+TOTAL_STD_BASE   = 18.18
 MIN_TOTAL_PRICE  = 1.75
 MAX_TOTAL_PRICE  = 2.15
 DISCORD_CHAR_LIMIT = 1900

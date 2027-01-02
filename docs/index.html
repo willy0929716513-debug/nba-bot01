@@ -2135,6 +2135,23 @@
     return out;
   }
 
+  // Every analyzed game already gets a "best bet" entry in daily_picks/
+  // daily_totals regardless of meets_threshold (see computeRecommendedMatchups's
+  // comment above) -- this just surfaces that full, unfiltered set so a
+  // zero-qualifying day can still show its single highest-edge entry as a
+  // clearly-labeled, reference-only "今日最佳一筆", without loosening
+  // EDGE_THRESHOLD itself or touching the real qualifying-picks list/stats.
+  function allPicksToday(data) {
+    var days = (data.regular_season || {}).days || [];
+    var out = [];
+    days.forEach(function (d) {
+      (d.picks || []).forEach(function (p) { out.push(p); });
+      (d.totals || []).forEach(function (t) { out.push(t); });
+    });
+    out.sort(function (a, b) { return b.edge - a.edge; });
+    return out;
+  }
+
   function renderHero(data) {
     var el = document.getElementById("hero-spotlight");
     var statsRow = document.getElementById("hero-stats-row");
@@ -2149,12 +2166,31 @@
       '<div class="hero-stat"><div class="v">' + qualifying.length + '</div><div class="l">達標推薦</div></div>';
 
     if (!qualifying.length) {
+      var fallback = allPicksToday(data)[0];
+      if (!fallback) {
+        el.innerHTML =
+          '<div class="hero-spotlight-label">' + svg("star") + ' Today’s Top Pick</div>' +
+          '<div class="empty" style="padding:4px 0;">' +
+            '<div class="body"><div class="title">目前沒有達到信心門檻的推薦</div>' +
+            '<div class="desc">模型今天分析的比賽都還沒有出現足夠優勢，等下一輪資料更新後再看看。</div></div>' +
+          '</div>';
+        return;
+      }
+      var fScore = confidenceScore(fallback.edge);
       el.innerHTML =
-        '<div class="hero-spotlight-label">' + svg("star") + ' Today’s Top Pick</div>' +
-        '<div class="empty" style="padding:4px 0;">' +
-          '<div class="body"><div class="title">目前沒有達到信心門檻的推薦</div>' +
-          '<div class="desc">模型今天分析的比賽都還沒有出現足夠優勢，等下一輪資料更新後再看看。</div></div>' +
+        '<div class="hero-spotlight-label">' + svg("star") + ' 今日最佳一筆（僅供參考）</div>' +
+        '<div class="hero-spotlight-matchup">' + matchupLogosOnly(fallback.matchup, 56) + '</div>' +
+        '<div class="hero-spotlight-main">' +
+          confidenceRing(fScore, 92, true) +
+          '<div class="hero-spotlight-pick">' +
+            '<div class="bet">' + esc(fallback.bet) + '</div>' +
+            '<span class="badge badge-status" style="margin-right:6px;">未達信心門檻</span>' +
+            '<span class="badge ' + tierBadgeClass(fallback.tier) + '">' + esc(fallback.tier) + '</span>' +
+            '<div class="meta" style="margin-top:8px;">勝率 <b>' + Number(fallback.prob).toFixed(1) + '%</b> ・ Edge <b>' + (fallback.edge >= 0 ? "+" : "") + Number(fallback.edge).toFixed(1) + '%</b></div>' +
+            '<div class="desc" style="margin-top:6px;font-size:11.5px;color:var(--ink-2);">今天沒有比賽達到信心門檻，這是目前分析中 edge 最高的一筆，僅供參考，並非正式推薦。</div>' +
+          '</div>' +
         '</div>';
+      animateRings(el);
       return;
     }
     var best = qualifying[0];
