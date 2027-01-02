@@ -2073,7 +2073,7 @@ def fetch_nhl_injuries():
 
     Deliberately informational only: shown in the NHL Discord/website
     output (like the NBA totals pipeline's "missing" field), but NOT fed
-    into predict_nhl_score()/analyze_nhl()'s edge math the way the NBA
+    into predict_nhl_margin()/analyze_nhl()'s edge math the way the NBA
     side's SUPERSTAR_PENALTY/STAR_PENALTY/LIMITED_PENALTY numbers are.
     Those were tuned against years of this project's own settled NBA
     history; there's no equivalent real calibration for what a given NHL
@@ -3138,80 +3138,129 @@ def build_elo_rankings(elo_ratings):
 
 NHL_SCORING_MODEL_MIN_GAMES = 100  # league-wide, roughly 3+ games/team across 32 teams, before team GF/GA averages are trusted
 
+# Real settled history (145 puck-line recommendations as of 2027-01-02) showed
+# a 35.2% win rate and a net loss, despite analyze_nhl()'s own backtested
+# margin_std/bias being fine (see scripts/backtest_nhl_margin_calibration.py:
+# MAE 2.15, bias +0.06, std 2.65 against the plain-GF/GA model below this
+# comment's predecessor). The actual problem: on the settled sample, the
+# model's own stated win rate (51.0%) was HIGHER than the market's own
+# devigged implied probability (40.9%), and real outcomes (34.8%) came in
+# BELOW even the market's number -- i.e. the market was a better predictor
+# than this model on exactly the games picked, the textbook sign of a too-
+# simple model (no opponent-strength adjustment, no recency/form signal)
+# mistaking its own blind spots for a market inefficiency whenever it
+# disagreed with the market the most. NBA's predict_margin() never had this
+# failure mode because build_live_ratings() already does strength-of-
+# schedule (SRS) adjustment and a capped recent-form term on top of the
+# raw average -- this NHL model previously had neither. Below ports that
+# same SRS+form structure onto a goals scale (see build_live_ratings()'s
+# own docstring for how/why), instead of continuing to trust plain season-
+# to-date GF/GA with no opponent or recency adjustment at all.
+NHL_SRS_ITERATIONS = 10   # same convergence count as SRS_ITERATIONS (NBA)
+NHL_FORM_GAMES     = 10   # same recency window as FORM_GAMES (NBA)
+NHL_FORM_SCALE     = 0.5  # same unitless "how much of the recent-vs-season gap to trust" fraction as FORM_SCALE (NBA) -- not a scale-dependent number, so it carries over directly
+# FORM_CAP (NBA) is 3.0 points against a measured margin residual std of
+# 14.49 points -- about 20.7% of one std. Applied to NHL's own measured
+# residual std (2.65 goals, from the pre-SRS model backtest above) at the
+# same ratio: 0.2071 * 2.65 = 0.549, rounded to 0.55 goals. A derived
+# equivalent, not a guess picked to fit any particular result.
+NHL_FORM_CAP       = 0.55
+# Re-backtested 2027-01-02 against this SRS+form model specifically
+# (scripts/backtest_nhl_margin_calibration.py, 553 out-of-sample games,
+# ratings/form built only from strictly earlier games): empirical std of
+# predict_nhl_margin()'s residuals. Fixed here the same way NBA's
+# DYNAMIC_STD_BASE is a periodically-recalibrated constant, rather than
+# computed live each run from plain (and, pre-SRS, structurally wrong)
+# population variance of actual margins.
+NHL_MARGIN_STD_BASE = 2.58
+
 
 def build_nhl_scoring_model(games):
-    """Goal-based scoring model for NHL's puck-line edge (analyze_nhl()'s
-    only market now), built from this season's real completed games only
-    (ESPN scoreboard via fetch_nhl_season_games()).
+    """Strength-of-schedule-adjusted, recency-weighted goal-margin model for
+    NHL's puck-line edge (analyze_nhl()'s only market now), built from this
+    season's real completed games only (ESPN scoreboard via
+    fetch_nhl_season_games()). Same SRS (opponent-adjusted net rating) +
+    capped recent-form structure as build_live_ratings() (NBA) -- see
+    NHL_SRS_ITERATIONS/NHL_FORM_GAMES/NHL_FORM_SCALE/NHL_FORM_CAP's comments
+    for why this replaced the previous plain season-to-date GF/GA average,
+    which had no opponent-strength or recency adjustment at all and, on
+    real settled history, lost money.
 
-    This deliberately does NOT reuse the NBA side's DYNAMIC_STD_BASE:
-    that's calibrated for a sport where games land in the 90-130 point
-    range, so a point-scale std is meaningless for a 2-7 goal sport.
-    margin_std here is instead the real, empirical standard deviation of
-    this season's actual (home - away) goal counts, in goal units, so
-    simulate_cover()'s Monte Carlo simulation runs on the right scale for
-    hockey instead of just inheriting basketball's. No total_std -- NHL
-    only recommends puck line (see analyze_nhl()'s docstring for why
-    totals was removed), so a totals-scale std would be dead weight.
-
-    Team goals-for/against are plain season-to-date per-game averages,
-    combined multiplicatively against the league average the same way
-    simple sports-scoring models commonly do -- no opponent-strength
-    adjustment, no injury data (no NHL injury feed wired in yet). A
-    first-pass model, not claimed to be more sophisticated than that.
+    No total_std/off-def split -- NHL only recommends puck line (see
+    analyze_nhl()'s docstring for why totals was removed), so only a single
+    net margin rating per team is needed, not separate offense/defense
+    numbers. league_avg is still measured and returned (cheap, harmless)
+    purely so has_scoring_model's existing "is there enough data yet" gate
+    keeps working unchanged.
 
     Returns margin_std/league_avg as None (and empty ratings) until
-    NHL_SCORING_MODEL_MIN_GAMES completed games are available -- early
-    in a season, per-team averages from a handful of games would be
-    noise, not signal, so puck line picks simply don't run yet rather
-    than running on unstable numbers.
+    NHL_SCORING_MODEL_MIN_GAMES completed games are available -- early in a
+    season, per-team averages from a handful of games would be noise, not
+    signal, so puck line picks simply don't run yet rather than running on
+    unstable numbers.
     """
     completed = [g for g in games if g["home"] in NHL_TEAM_CN and g["away"] in NHL_TEAM_CN]
     if len(completed) < NHL_SCORING_MODEL_MIN_GAMES:
         return {"ratings": {}, "league_avg": None, "home_adv": 0.0,
                 "margin_std": None, "n_games": len(completed)}
 
-    gf, ga, margins = {}, {}, []
-    for g in completed:
-        h, a, hs, vs = g["home"], g["away"], g["hs"], g["vs"]
-        gf.setdefault(h, []).append(hs)
-        ga.setdefault(h, []).append(vs)
-        gf.setdefault(a, []).append(vs)
-        ga.setdefault(a, []).append(hs)
-        margins.append(hs - vs)
-
     def mean(xs):
         return sum(xs) / len(xs)
 
-    def pstd(xs, m):
-        return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5
+    team_games = {}
+    for g in completed:
+        h, a, hs, vs, d = g["home"], g["away"], g["hs"], g["vs"], g["date"]
+        team_games.setdefault(h, []).append({"opp": a, "pf": hs, "pa": vs, "date": d})
+        team_games.setdefault(a, []).append({"opp": h, "pf": vs, "pa": hs, "date": d})
 
-    all_team_goals = [v for vals in gf.values() for v in vals]
-    league_avg = mean(all_team_goals)
-    home_adv   = mean(margins)
-    ratings    = {t: {"gf": mean(gf[t]), "ga": mean(ga[t])} for t in gf}
+    teams = list(team_games.keys())
+    for t in teams:
+        team_games[t].sort(key=lambda x: x["date"])
+
+    raw_margin = {t: mean([g["pf"] - g["pa"] for g in team_games[t]]) for t in teams}
+
+    net = dict(raw_margin)
+    for _ in range(NHL_SRS_ITERATIONS):
+        net = {
+            t: mean([(g["pf"] - g["pa"]) + net.get(g["opp"], 0.0) for g in team_games[t]])
+            for t in teams
+        }
+
+    ratings = {}
+    for t in teams:
+        recent = team_games[t][-NHL_FORM_GAMES:]
+        recent_margin = mean([g["pf"] - g["pa"] for g in recent])
+        form = max(-NHL_FORM_CAP, min(NHL_FORM_CAP, (recent_margin - raw_margin[t]) * NHL_FORM_SCALE))
+        ratings[t] = {"net": round(net[t], 3), "form": round(form, 3)}
+
+    league_avg = mean([g["hs"] for g in completed] + [g["vs"] for g in completed])
+    home_adv   = mean([g["hs"] - g["vs"] for g in completed])
 
     return {
         "ratings":    ratings,
         "league_avg": round(league_avg, 3),
         "home_adv":   round(home_adv, 3),
-        "margin_std": round(pstd(margins, home_adv), 3),
+        "margin_std": NHL_MARGIN_STD_BASE,
         "n_games":    len(completed),
     }
 
 
-def predict_nhl_score(home, away, scoring_model):
-    """Expected goals for each side: own offense vs opponent's defense,
-    each expressed as a multiple of league average, the same off-vs-def
-    shape predict_total() uses for NBA -- just on a goals scale with a
-    real (not NBA-borrowed) home-ice term."""
-    league_avg = scoring_model["league_avg"]
-    ratings    = scoring_model["ratings"]
-    h = ratings.get(home, {"gf": league_avg, "ga": league_avg})
-    a = ratings.get(away, {"gf": league_avg, "ga": league_avg})
-    home_goals = league_avg * (h["gf"] / league_avg) * (a["ga"] / league_avg) + scoring_model["home_adv"] / 2
-    away_goals = league_avg * (a["gf"] / league_avg) * (h["ga"] / league_avg) - scoring_model["home_adv"] / 2
-    return home_goals, away_goals
+def predict_nhl_margin(home, away, scoring_model):
+    """Expected (home - away) goal margin: same SRS-net-plus-form shape as
+    predict_margin() (NBA) -- each team's net rating already sits on a
+    zero-centered "margin vs an average team" scale, so the two teams'
+    difference (halved, since each net independently estimates the full
+    margin against a league-average opponent) plus home_adv is the
+    matchup's expected margin. See build_nhl_scoring_model()'s docstring
+    for why this replaced the previous off-vs-def multiplicative goals
+    model."""
+    home_adv = scoring_model["home_adv"]
+    ratings  = scoring_model["ratings"]
+    h = ratings.get(home, {"net": 0.0, "form": 0.0})
+    a = ratings.get(away, {"net": 0.0, "form": 0.0})
+    h_net = h["net"] + h["form"]
+    a_net = a["net"] + a["form"]
+    return (h_net - a_net) / 2 + home_adv
 
 
 def build_nfl_elo_ratings(games):
@@ -3286,7 +3335,10 @@ def build_nfl_scoring_model(games):
 
 
 def predict_nfl_score(home, away, scoring_model):
-    """Same off-vs-def shape as predict_nhl_score(), on a points scale."""
+    """Off-vs-def multiplicative goals/points shape (NHL's own puck-line
+    model moved off this onto an SRS+form margin model -- see
+    build_nhl_scoring_model()'s docstring -- but NFL still needs a totals
+    market, which this shape supports and the margin-only model doesn't)."""
     league_avg = scoring_model["league_avg"]
     ratings    = scoring_model["ratings"]
     h = ratings.get(home, {"pf": league_avg, "pa": league_avg})
@@ -3310,7 +3362,22 @@ def tier_from_edge(meets_threshold, edge):
     return "⭐ 穩定"
 
 
-NHL_EDGE_THRESHOLD = 0.07  # lowered from 0.08 at the user's request once NHL started writing real settled history (see analyze_nhl()) -- a relative edge % (model vs. devigged market), not a scoring-scale number
+# Raised from 0.07 (itself lowered from an original 0.08 once NHL started
+# writing real settled history): that trust turned out to be premature --
+# 145 settled puck-line recommendations came in at a 35.2% win rate and a
+# net loss, and on that same sample the model's own stated win rate (51.0%)
+# was HIGHER than the market's own devigged implied probability (40.9%),
+# while the real outcome (34.8%) landed BELOW even the market's number. The
+# model/market blend (predict_nhl_margin(), just ported NBA's SRS+form
+# structure, see build_nhl_scoring_model()'s docstring) is a real
+# improvement but still lacks any opponent-strength-independent signal the
+# market already prices in (injuries, goalie starts, trades), so it can
+# still be wrong in exactly the cases it disagrees with the market the
+# most -- same reasoning as SUMMER_EDGE_THRESHOLD's "noisier signal needs
+# more edge before it counts as real", raised a full 0.03 above even the
+# original 0.08 given how large and real this specific miscalibration was.
+# A relative edge % (model vs. devigged market), not a scoring-scale number.
+NHL_EDGE_THRESHOLD = 0.11
 
 
 def analyze_nhl(odds_games, scoring_model, today_s, nhl_injuries=None,
@@ -3319,12 +3386,13 @@ def analyze_nhl(odds_games, scoring_model, today_s, nhl_injuries=None,
     user's request (moneyline and totals used to also run here; both were
     removed, not just hidden from output, so a book's h2h/totals markets
     no longer cost a wasted pass over this function's main loop). Uses
-    build_nhl_scoring_model()'s real goal-based projection and empirical
-    std, blended with the market consensus line the same MODEL_WEIGHT/
-    MARKET_WEIGHT way the NBA spread pipeline already does. Produces no
-    picks at all when scoring_model has no usable numbers yet (early
-    season, under NHL_SCORING_MODEL_MIN_GAMES) -- unlike before, there's
-    no Elo-only moneyline fallback to keep running in that window.
+    predict_nhl_margin()'s SRS-plus-form projection (see
+    build_nhl_scoring_model()'s docstring) and its backtested
+    NHL_MARGIN_STD_BASE, blended with the market consensus line the same
+    MODEL_WEIGHT/MARKET_WEIGHT way the NBA spread pipeline already does.
+    Produces no picks at all when scoring_model has no usable numbers yet
+    (early season, under NHL_SCORING_MODEL_MIN_GAMES) -- unlike before,
+    there's no Elo-only moneyline fallback to keep running in that window.
 
     Uses compute_target_date(odds_games, today_s) rather than literally
     filtering on today_s -- the same "today_s is usually the wrong date"
@@ -3389,8 +3457,7 @@ def analyze_nhl(odds_games, scoring_model, today_s, nhl_injuries=None,
             if existing is None or edge > existing["edge"]:
                 picks[key] = entry
 
-        model_home_goals, model_away_goals = predict_nhl_score(home, away, scoring_model)
-        model_margin = model_home_goals - model_away_goals
+        model_margin = predict_nhl_margin(home, away, scoring_model)
         margin_std   = scoring_model["margin_std"]
 
         # ---- Puck line ----
@@ -3461,7 +3528,7 @@ def format_nhl_section(nhl_picks):
     confidence as the NBA side's years-of-calibration-backed numbers."""
     if not nhl_picks:
         return ""
-    lines = ["\n🏒 **NHL 冰球分析**（新功能，進球模型+市場讓分混合，目前尚無歷史命中率可參考，僅供觀察）\n"]
+    lines = ["\n🏒 **NHL 冰球分析**（模型+市場讓分混合，樣本尚小，歷史命中率僅供參考）\n"]
     for p in sorted(nhl_picks, key=lambda x: x["edge"], reverse=True):
         tag = "🎯推薦" if p["meets_threshold"] else "👀觀察中"
         label = NHL_MARKET_LABEL.get(p["market"], p["market"])
